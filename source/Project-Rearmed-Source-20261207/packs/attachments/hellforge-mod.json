@@ -1,0 +1,16 @@
+{
+  "format": 1,
+  "id": "armscompanies.zz-attachments.rearmed",
+  "name": "Arms Companies - Attachments - Rearmed (Startup Retry Test)",
+  "version": "0.3.2.24",
+  "description": "Hold-R flashlight switching can no longer crash on launcher hosts such as BR-36C. Finds its records in game tables HellForge has enlarged (many mod weapons loaded). Otherwise as 0.3.2.22: Waits for the validated engine node API before installing side-module hooks. Bounded retry; preserves equipped rails, paints, hand poses and all assets from 0.3.2.21.",
+  "gameplay": true,
+  "coop": "shared",
+  "code": {
+    "dll": "rearmed_attachments.dll",
+    "sdk": 20,
+    "prebuilt": true,
+    "game": "25480438",
+    "live": false
+  }
+}

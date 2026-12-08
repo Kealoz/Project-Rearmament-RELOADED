@@ -1,0 +1,16 @@
+static const AttachmentDef attachment_defs[]={
+{0x66931737u,0x8fefc764u,0x0d4bedd7u,0x8a8f221595c72640ull,0xa0b52d203e689d18ull,"armscompanies/flash/executioner/attachment/8fefc764",0,0x0000000000000000ull,"Compensator"},
+{0x66931737u,0xcc97c89eu,0x3443b1c2u,0x9eef75581ae074c7ull,0xf9c6092b665018b8ull,"armscompanies/flash/executioner/attachment/cc97c89e",0,0x0000000000000000ull,"Flash Hider"},
+{0x66931737u,0x5c890dd5u,0xb4419537u,0x2e0f0add534ea5a5ull,0xbae475a09bb6d059ull,"armscompanies/flash/executioner/attachment/5c890dd5",0,0x2e0f0add534ea5a5ull,"Muzzle Brake"},
+{0x66931737u,0xe8c28b34u,0xb1d04579u,0x974f6e84dc5db600ull,0x3d18c135000c36dcull,"armscompanies/flash/executioner/attachment/e8c28b34",0,0x0000000000000000ull,"COMBAT SCOPE 4x"},
+{0x66931737u,0x67e0a480u,0x1417ee0du,0x6986f68a7ba7fb32ull,0x19fc5c5b031a4af2ull,"armscompanies/flash/executioner/attachment/67e0a480",0,0x0000000000000000ull,"SNIPER SCOPE 10x"},
+{0x66931737u,0x322a9233u,0x0defb40cu,0xb13c109f3140861eull,0x3d4d0e14458f4150ull,"armscompanies/flash/executioner/attachment/322a9233",0,0x0000000000000000ull,"Service 2x Scope"},
+{0x66931737u,0xbf35eff8u,0x0ffa4fb1u,0x069490abd1c49b48ull,0x411c4fd07740a7ddull,"armscompanies/flash/executioner/attachment/bf35eff8",0,0x0000000000000000ull,"Angled Foregrip"},
+{0x66931737u,0x000586adu,0x0ec4673bu,0xc5b07e2f9f107773ull,0x3ae1f60c5efd2b43ull,"armscompanies/flash/executioner/attachment/000586ad",0,0x0000000000000000ull,"Angled Foregrip With Laser"},
+{0x66931737u,0xd9a3531eu,0x4b0fcfe0u,0xd51a6de58794ca13ull,0x309f7e645a8d2b56ull,"armscompanies/flash/executioner/attachment/d9a3531e",0,0x0000000000000000ull,"Laser Sight Flashlight"},
+{0x66931737u,0xcd20c750u,0x0c7efb50u,0x81deb83d85b3fdaaull,0xf9df21c8e52cac95ull,"armscompanies/flash/executioner/attachment/cd20c750",0,0x0000000000000000ull,"Vertical Grip"},
+{0x66931737u,0xaee1b645u,0x90762522u,0x2f34afd0e1c97ef6ull,0x9549ff64ba3fd5a1ull,"armscompanies/flash/executioner/attachment/aee1b645",0,0x0000000000000000ull,"Vertical Grip Flashlight"},
+};
+static const AttachmentField attachment_fields[]={{0u,236u,960u,HF_TYPE_F32},{0u,236u,984u,HF_TYPE_F32},{0u,236u,976u,HF_TYPE_F32},{0u,236u,968u,HF_TYPE_F32},{1u,236u,960u,HF_TYPE_F32},{1u,236u,992u,HF_TYPE_F32},{1u,236u,976u,HF_TYPE_F32},{1u,236u,1000u,HF_TYPE_F32},{1u,236u,984u,HF_TYPE_F32},{1u,236u,968u,HF_TYPE_F32},{2u,236u,960u,HF_TYPE_F32},{2u,236u,984u,HF_TYPE_F32},{2u,236u,976u,HF_TYPE_F32},{2u,236u,968u,HF_TYPE_F32},{3u,236u,960u,HF_TYPE_F32},{4u,236u,960u,HF_TYPE_F32},{5u,236u,960u,HF_TYPE_F32},{6u,236u,960u,HF_TYPE_F32},{6u,236u,968u,HF_TYPE_F32},{6u,236u,976u,HF_TYPE_F32},{6u,236u,984u,HF_TYPE_F32},{7u,236u,960u,HF_TYPE_F32},{7u,236u,968u,HF_TYPE_F32},{7u,236u,976u,HF_TYPE_F32},{7u,236u,984u,HF_TYPE_F32},{8u,236u,960u,HF_TYPE_F32},{9u,236u,960u,HF_TYPE_F32},{9u,236u,968u,HF_TYPE_F32},{9u,236u,976u,HF_TYPE_F32},{10u,236u,960u,HF_TYPE_F32},{10u,236u,968u,HF_TYPE_F32},{10u,236u,976u,HF_TYPE_F32}};
+static const struct {int set;double value;} presets[32]={{0,0}};
+static const struct {uint32_t weapon;unsigned definition;} bindings[]={{0x66931737u,0u},{0x66931737u,1u},{0x66931737u,2u},{0x66931737u,3u},{0x66931737u,4u},{0x66931737u,5u},{0x66931737u,6u},{0x66931737u,7u},{0x66931737u,8u},{0x66931737u,9u},{0x66931737u,10u}};

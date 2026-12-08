@@ -1,0 +1,108 @@
+{
+  "format": 1,
+  "patches": [
+    {
+      "package": "trio/rearmed/attachments/assets",
+      "resources": [
+        {
+          "texture": "icons/gp31.png",
+          "name": "trio/rearmed/attachments/hud/gp31",
+          "format": "bc3"
+        },
+        {
+          "type": "bones",
+          "include": [
+            "0x2D761A80BCBFE792"
+          ]
+        },
+        {
+          "type": "material",
+          "include": [
+            "0x2659A0B89D51D5A8",
+            "0x309186D1C349FB78",
+            "0x5990E5EFBCA8AE21",
+            "0x84B327056BAF1C6D",
+            "0x2D488B210A54DF9D",
+            "0x4C27D54D51C298AB",
+            "0x6B9F33361B025760",
+            "0x75F87AD2AE08E9C2",
+            "0xAF6DDF28AEF32389",
+            "0xB4306D6F01E53F66",
+            "0xC055D728EE68E07F"
+          ]
+        },
+        {
+          "type": "physics",
+          "include": [
+            "0x2D761A80BCBFE792"
+          ]
+        },
+        {
+          "type": "texture",
+          "include": [
+            "0x17C4075F57E4211A",
+            "0x79588351561116CA",
+            "0x7DB10F0A89343DC7",
+            "0x8FDFEBF7B69F5A87",
+            "0xA82E6CF51FA31C88",
+            "0xBFEFC8B1B381A00F",
+            "0xC58508F5A4347B90",
+            "0xE21128CA48E27A13",
+            "0xF37A4E756300AB32",
+            "0xF4EF9BEF746C4944",
+            "0xF8B2508E99FB9F28",
+            "0xFD1C5BB8EDFD52F0",
+            "0x04A884C938E65FB9",
+            "0x0DF23F7475814094",
+            "0x3E55B69D419F5EB8",
+            "0x5FA17319897CA419",
+            "0x600ADF9F851B0452",
+            "0x60976B35E7366E6F",
+            "0x61E6AD3990DAF365",
+            "0x8913868A1E997A60",
+            "0x8D2900D53105DA75",
+            "0x988586829CA7CFC0",
+            "0x996FF5FC3A84A8AC",
+            "0xA09B168356FBF052",
+            "0xCF0CC31B981786C9"
+          ]
+        },
+        {
+          "type": "unit",
+          "include": [
+            "0x2D761A80BCBFE792",
+            "0x177863EFEC0C9807",
+            "0x1CCC1838CF7137C4",
+            "0xCE5A33E0063824F1",
+            "0xE6B6467135035059",
+            "0xF40DEA68B213B005"
+          ]
+        }
+      ]
+    },
+    {
+      "package": "armscompanies/zz-attachments/hud_sprite_pages",
+      "load": "session",
+      "resources": [
+        {
+          "icon": "icons/hud-sprites/00.png",
+          "name": "armscompanies/zz-attachments/hud_sprite_pages/page/bbb8b36d5fca4411",
+          "prepare": "image"
+        }
+      ]
+    },
+    {
+      "package": "armscompanies/shared/side_modules/muster_rail/assets",
+      "load": "session",
+      "resources": [
+        {
+          "type": "unit",
+          "include": [
+            "0xE6B6467135035059",
+            "0x7441B048B94491FC"
+          ]
+        }
+      ]
+    }
+  ]
+}

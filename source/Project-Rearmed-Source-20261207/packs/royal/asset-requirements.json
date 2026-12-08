@@ -1,0 +1,57 @@
+{
+  "reference_archive": "Rearmed-Trios-Royal-Armoury-0.3.2.03-Rifle-SMG-Side-Modules-Test.zip",
+  "archive_sha256": "6a13337e2b917e14b2612332e26190f6a4c57877792a76d23b8cff6562b11649",
+  "omitted_payloads": [
+    {
+      "path": "data/007e093ca718ca1a.patch_0",
+      "bytes": 47323328,
+      "sha256": "14e7d4ee20c4d70b5251fe6d3d43ed18539be0c6960873724bc57d45f16a6dd0"
+    },
+    {
+      "path": "data/007e093ca718ca1a.patch_0.gpu_resources",
+      "bytes": 202787712,
+      "sha256": "171b33bdef3a60c21865af4e72b1acbdaeec5ee97c01566f481e5f69d6fc269c"
+    },
+    {
+      "path": "data/007e093ca718ca1a.patch_0.stream",
+      "bytes": 186640544,
+      "sha256": "524a007299f6d8565d9fc27065d7b5b4dc55f6cfce69a07034eb2b9719c46c4d"
+    },
+    {
+      "path": "data/007e093ca718ca1a.patch_1",
+      "bytes": 24992,
+      "sha256": "70fbdd30747d695b7cc51a6cdeea03202736dba2dd69702fc916b76b7063dc33"
+    },
+    {
+      "path": "data/007e093ca718ca1a.patch_1.gpu_resources",
+      "bytes": 1627926,
+      "sha256": "6b808bce1ae77623004deaa6fa53fbd37b9b7db10ed1d48ae877e7a7a489e157"
+    },
+    {
+      "path": "data/007e093ca718ca1a.patch_1.stream",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "data/4ebf073866c9dc51.patch_0",
+      "bytes": 420,
+      "sha256": "53a063fa7484afe3cdbf1f75e9d058b3649086473f51044f156f77d49ad25495"
+    },
+    {
+      "path": "data/4ebf073866c9dc51.patch_0.gpu_resources",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "data/4ebf073866c9dc51.patch_0.stream",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "royal_guns.dll",
+      "bytes": 334848,
+      "sha256": "58e74560471930a258880f8edfd149531b4534f746761d10a8f368dd7fbcc463"
+    }
+  ],
+  "assembly": "tools/assemble.py overlays the rebuilt DLL onto this exact original archive; assets are not embedded in this source ZIP."
+}

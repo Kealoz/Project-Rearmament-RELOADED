@@ -1,0 +1,57 @@
+{
+  "reference_archive": "Rearmed-Freelancer-Industries-0.3.2-Rifle-SMG-Side-Modules-Test.zip",
+  "archive_sha256": "8db29bd607170303bfbb0373dcfc143a1c64cd4c6356b9fdfe3c4d702aeef17f",
+  "omitted_payloads": [
+    {
+      "path": "data/007e093ca718ca1a.patch_0",
+      "bytes": 37700880,
+      "sha256": "dc74011929d16e8e87ae54a42c589996fc71ca5a079dc554c5194856201efc90"
+    },
+    {
+      "path": "data/007e093ca718ca1a.patch_0.gpu_resources",
+      "bytes": 181967152,
+      "sha256": "1036f3788b0893486163c3a16d9bfbcc273e6d57157cb258821bae32317fa51a"
+    },
+    {
+      "path": "data/007e093ca718ca1a.patch_0.stream",
+      "bytes": 47693568,
+      "sha256": "1197458b2ba9533a1de30fac8561c9664014b517dd4780a800ec76f99a5631b2"
+    },
+    {
+      "path": "data/007e093ca718ca1a.patch_1",
+      "bytes": 47732,
+      "sha256": "9003c6549d507604257b3569893a9029698cf7ef0587fe851241d8a9951d1623"
+    },
+    {
+      "path": "data/007e093ca718ca1a.patch_1.gpu_resources",
+      "bytes": 20312442,
+      "sha256": "630f8c1e4fcb811cb8b4aa2fd1bec1318d69e65881d8b126fc0558f0abd68f34"
+    },
+    {
+      "path": "data/007e093ca718ca1a.patch_1.stream",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "data/a51ede27a22073a3.patch_0",
+      "bytes": 540,
+      "sha256": "48825b07699a46e5bb7e666fa7010d3cb0d1a031923c3c36052b566be1ce39fb"
+    },
+    {
+      "path": "data/a51ede27a22073a3.patch_0.gpu_resources",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "data/a51ede27a22073a3.patch_0.stream",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "freelancer_guns.dll",
+      "bytes": 214528,
+      "sha256": "00fae71d783b71fde746cbe4f2c987b2ec158fd90b27faa3a9402fcece91f949"
+    }
+  ],
+  "assembly": "tools/assemble.py overlays the rebuilt DLL onto this exact original archive; assets are not embedded in this source ZIP."
+}

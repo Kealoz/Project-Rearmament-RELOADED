@@ -1,0 +1,38 @@
+[
+  {
+    "pack": "attachments",
+    "translation_units": 13,
+    "strict_compile": true,
+    "dll": "rearmed_attachments.dll"
+  },
+  {
+    "pack": "marin",
+    "translation_units": 10,
+    "strict_compile": true,
+    "dll": "marin_guns.dll"
+  },
+  {
+    "pack": "marlon",
+    "translation_units": 14,
+    "strict_compile": true,
+    "dll": "marlon_guns.dll"
+  },
+  {
+    "pack": "royal",
+    "translation_units": 13,
+    "strict_compile": true,
+    "dll": "royal_guns.dll"
+  },
+  {
+    "pack": "freelancer",
+    "translation_units": 9,
+    "strict_compile": true,
+    "dll": "freelancer_guns.dll"
+  },
+  {
+    "pack": "flash",
+    "translation_units": 10,
+    "strict_compile": true,
+    "dll": "flash_guns.dll"
+  }
+]

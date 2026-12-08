@@ -1,0 +1,8 @@
+[
+  {
+    "pack": "attachments",
+    "translation_units": 13,
+    "strict_compile": true,
+    "dll": "rearmed_attachments.dll"
+  }
+]

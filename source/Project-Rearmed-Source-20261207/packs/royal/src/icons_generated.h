@@ -1,0 +1,1 @@
+static const RearmedIcon icons[]={{0x654a79d53fea9fbfull,0x419af626782d72a5ull,"LMG-48 Resolute"},{0x7e98e706c3042017ull,0x906bd08ac52ced77ull,"AR-23L Liberator Legacy"},{0x5acc800c4bf09dd2ull,0xba1a321e59a422b9ull,"AR-23L/GL Legacy Grenadier"},{0xdd82c1810489499dull,0x1d38c1aeca24338full,"M-100S Chaingun"}};

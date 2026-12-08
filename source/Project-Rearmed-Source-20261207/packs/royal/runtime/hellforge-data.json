@@ -1,0 +1,31 @@
+{
+  "format": 1,
+  "patches": [
+    {
+      "package": "armscompanies/trio/hud_sprite_pages",
+      "load": "session",
+      "resources": [
+        {
+          "icon": "icons/hud-sprites/00.png",
+          "name": "armscompanies/trio/hud_sprite_pages/page/419af626782d72a5",
+          "prepare": "image"
+        },
+        {
+          "icon": "icons/hud-sprites/01.png",
+          "name": "armscompanies/trio/hud_sprite_pages/page/906bd08ac52ced77",
+          "prepare": "image"
+        },
+        {
+          "icon": "icons/hud-sprites/02.png",
+          "name": "armscompanies/trio/hud_sprite_pages/page/ba1a321e59a422b9",
+          "prepare": "image"
+        },
+        {
+          "icon": "icons/hud-sprites/03.png",
+          "name": "armscompanies/trio/hud_sprite_pages/page/1d38c1aeca24338f",
+          "prepare": "image"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "modules": 7,
+  "production_translation_units": 70,
+  "named_focused_tests": 32,
+  "test_executions": 34,
+  "unresolved_production_includes": [],
+  "assembly_smoke": "UI archive: non-DLL bytes unchanged",
+  "runtime_install_changes": false,
+  "excluded_from_source_archive": [
+    ".build/",
+    "dist/",
+    "game-derived patch data",
+    "compiler caches",
+    "credentials/profiles/logs/dumps"
+  ]
+}

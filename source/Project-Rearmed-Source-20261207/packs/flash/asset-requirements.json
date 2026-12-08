@@ -1,0 +1,237 @@
+{
+  "reference_archive": "Rearmed-Flash-Industries-0.3.4-Rifle-SMG-Side-Modules-Test.zip",
+  "archive_sha256": "e239d2f921b4ddef21d97063dfbbdca4c846394509bdc4e1eef5f2f466dbe4cb",
+  "omitted_payloads": [
+    {
+      "path": "data/2a9c85ac32476d00.patch_0",
+      "bytes": 300,
+      "sha256": "45d24f5cc3f75f6bf9b2b24ae23068d2f55767f313d64a05a22e1d90bd2182ed"
+    },
+    {
+      "path": "data/2a9c85ac32476d00.patch_0.gpu_resources",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "data/2a9c85ac32476d00.patch_0.stream",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "data/a00e11d8c2217293.patch_0",
+      "bytes": 580,
+      "sha256": "642bab584fc9d6c267bedfe1f272bb61b4ef0cc5a41f1421cb9f261987bf76c1"
+    },
+    {
+      "path": "data/a00e11d8c2217293.patch_0.gpu_resources",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "data/a00e11d8c2217293.patch_0.stream",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "data/b32a1cff21ee0fa7.patch_0",
+      "bytes": 492944,
+      "sha256": "d5bd58957dfc9d9d8de8c5a718ce4cf84581400652ed72c1329d86f2939343d3"
+    },
+    {
+      "path": "data/b32a1cff21ee0fa7.patch_0.gpu_resources",
+      "bytes": 77132432,
+      "sha256": "8f06f316c1f48f8a5a05ea0f96aecdba723bbe161a9c218618e9754fa3a1a32f"
+    },
+    {
+      "path": "data/b32a1cff21ee0fa7.patch_0.stream",
+      "bytes": 44237808,
+      "sha256": "39408e223cefc6fd8ec6a50c1790af92bb50236546bf0f88d6e4825ce84051e0"
+    },
+    {
+      "path": "data/b32a1cff21ee0fa7.patch_1",
+      "bytes": 44336,
+      "sha256": "c55689ed7f0ba92c28c22a7d06c05a1ed54919cc29319114ef50ddfca2928b12"
+    },
+    {
+      "path": "data/b32a1cff21ee0fa7.patch_1.gpu_resources",
+      "bytes": 16615740,
+      "sha256": "50e5f704390a16a7660a387ad1768c5125384904a604be3ffe4bbe5650f41d48"
+    },
+    {
+      "path": "data/b32a1cff21ee0fa7.patch_1.stream",
+      "bytes": 16253152,
+      "sha256": "66013b96e8645944404d8129e7e779d601978ea01b7e3d298f3ef82ce5812c96"
+    },
+    {
+      "path": "data/b32a1cff21ee0fa7.patch_10",
+      "bytes": 75344,
+      "sha256": "ce9746508a578f2577bee1811f2c5190f2ed04e6ba0363c35e80b49f921b95a3"
+    },
+    {
+      "path": "data/b32a1cff21ee0fa7.patch_10.gpu_resources",
+      "bytes": 15368832,
+      "sha256": "7fcfc6974d646ee4746052398f44c5e10c6803d8fd44382a700701ff99a03635"
+    },
+    {
+      "path": "data/b32a1cff21ee0fa7.patch_10.stream",
+      "bytes": 17214336,
+      "sha256": "3cf768755c4c3f989daaa19d50535f0c21d4c83941f16e06d9d50be69c9ef0be"
+    },
+    {
+      "path": "data/b32a1cff21ee0fa7.patch_11",
+      "bytes": 79380,
+      "sha256": "eb7710ddcd598d2f275bfb404024b2b27a2be863fd8f33c5223d4642b6833227"
+    },
+    {
+      "path": "data/b32a1cff21ee0fa7.patch_11.gpu_resources",
+      "bytes": 32315750,
+      "sha256": "a82e4a8d097a5975abdde63e96a3df6b3898b4abcb90ad33a3640b7299dd759a"
+    },
+    {
+      "path": "data/b32a1cff21ee0fa7.patch_11.stream",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "data/b32a1cff21ee0fa7.patch_12",
+      "bytes": 40308,
+      "sha256": "d52f12acf1ec2054279e6604e43ab2e74e80c878d698fd4834bbb02277ab8a30"
+    },
+    {
+      "path": "data/b32a1cff21ee0fa7.patch_12.gpu_resources",
+      "bytes": 10544968,
+      "sha256": "b8df9171dcf2954ea91203973a1c2af9c8bad5991457916d4b4b52cc361a215b"
+    },
+    {
+      "path": "data/b32a1cff21ee0fa7.patch_12.stream",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "data/b32a1cff21ee0fa7.patch_2",
+      "bytes": 20056,
+      "sha256": "7ba14cefc10e5007d010f47fc1157cb1444a81d3f0d4882f4a80194edc2c43a4"
+    },
+    {
+      "path": "data/b32a1cff21ee0fa7.patch_2.gpu_resources",
+      "bytes": 7924796,
+      "sha256": "2c558991b1dab7ec79cb38432d89607b162c0e7b4970f8136f1399a2b9171276"
+    },
+    {
+      "path": "data/b32a1cff21ee0fa7.patch_2.stream",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "data/b32a1cff21ee0fa7.patch_3",
+      "bytes": 20056,
+      "sha256": "dd9959d29911efc2546761c1976bdd60a23ec07f9d18c02c754b654517cd8dd0"
+    },
+    {
+      "path": "data/b32a1cff21ee0fa7.patch_3.gpu_resources",
+      "bytes": 7764988,
+      "sha256": "c5c03bffa560dca944bb58c309b387fa12f849cce69f4a7c52072a1ef557b95e"
+    },
+    {
+      "path": "data/b32a1cff21ee0fa7.patch_3.stream",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "data/b32a1cff21ee0fa7.patch_4",
+      "bytes": 19412,
+      "sha256": "66a64ab69840c1005ca57077c833687935d02c9bb8c04a4cdbe204e508044b42"
+    },
+    {
+      "path": "data/b32a1cff21ee0fa7.patch_4.gpu_resources",
+      "bytes": 9466910,
+      "sha256": "f460b5a6943a07f4bfb74c6df14fa28d1638f827dc2c8bbdf135532f40d8a745"
+    },
+    {
+      "path": "data/b32a1cff21ee0fa7.patch_4.stream",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "data/b32a1cff21ee0fa7.patch_5",
+      "bytes": 77220,
+      "sha256": "de88605de1d0423388e67e10f50ad0c2b5b09d44f58a1b33d932ce2759e1226e"
+    },
+    {
+      "path": "data/b32a1cff21ee0fa7.patch_5.gpu_resources",
+      "bytes": 28381256,
+      "sha256": "57dba8ef079dd80eb1b77a98b31fbdaf7e71cfaea1d03ccad7c50fdac2e7ffb3"
+    },
+    {
+      "path": "data/b32a1cff21ee0fa7.patch_5.stream",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "data/b32a1cff21ee0fa7.patch_6",
+      "bytes": 23296,
+      "sha256": "44e30ee75835d42a26e7ac0a77d6f01db4ccada64a86d9382a4cbf4b9a471a14"
+    },
+    {
+      "path": "data/b32a1cff21ee0fa7.patch_6.gpu_resources",
+      "bytes": 495488,
+      "sha256": "2db5458e0673855b2f603f0b174f164ece00c9ebf8dd336807e8ef1572c56d0f"
+    },
+    {
+      "path": "data/b32a1cff21ee0fa7.patch_6.stream",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "data/b32a1cff21ee0fa7.patch_7",
+      "bytes": 5952,
+      "sha256": "d5f0868cdeb533fb81101f9c9a62f6725c4dcc4ef1b0111fbb4ba2a1e5bd079c"
+    },
+    {
+      "path": "data/b32a1cff21ee0fa7.patch_7.gpu_resources",
+      "bytes": 105388,
+      "sha256": "b4a25dc33e0dc8c8dbf5a1e721620ee957168a8a0074aadb9302716849c7e5ca"
+    },
+    {
+      "path": "data/b32a1cff21ee0fa7.patch_7.stream",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "data/b32a1cff21ee0fa7.patch_8",
+      "bytes": 128560,
+      "sha256": "ad188d839bbbe7779710699c7fbec26f99431bec710ffdc75a24ed8bdad1ca55"
+    },
+    {
+      "path": "data/b32a1cff21ee0fa7.patch_8.gpu_resources",
+      "bytes": 33006976,
+      "sha256": "07f53612395437f847571d8ce9ca818d58794e4cb9ba5ff841e8022c325d7370"
+    },
+    {
+      "path": "data/b32a1cff21ee0fa7.patch_8.stream",
+      "bytes": 34384992,
+      "sha256": "c4f08ebcb481fd738bd7d2e42bfac481cc3b6497e3b2a2771fd1f73417cb01cb"
+    },
+    {
+      "path": "data/b32a1cff21ee0fa7.patch_9",
+      "bytes": 11372,
+      "sha256": "017ef857a9c27118490c9c75fb8aabc99774e59aebd16ff47802ee41bd1823d5"
+    },
+    {
+      "path": "data/b32a1cff21ee0fa7.patch_9.gpu_resources",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "data/b32a1cff21ee0fa7.patch_9.stream",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "flash_guns.dll",
+      "bytes": 217088,
+      "sha256": "9a416631ce577bb65d02d0debb4ee91aff87ef11d732417356526cc67a6cb09b"
+    }
+  ],
+  "assembly": "tools/assemble.py overlays the rebuilt DLL onto this exact original archive; assets are not embedded in this source ZIP."
+}

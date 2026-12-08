@@ -1,0 +1,9 @@
+{
+  "format": 1,
+  "id": "armscompanies.armoury-horizontal-test",
+  "name": "Arms Companies - Armoury Overhaul",
+  "version": "1.0.1",
+  "description": "Native weapon Customize page experiment with a centered preview and a fixed full-gun preview, slot filters, and a toggleable stats card.",
+  "gameplay": false,
+  "code": {"dll":"armoury_horizontal.dll","sdk":20,"prebuilt":true,"game":"25480438","live":false}
+}

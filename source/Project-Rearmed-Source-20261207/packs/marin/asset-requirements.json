@@ -1,0 +1,237 @@
+{
+  "reference_archive": "Rearmed-MarinKunzie-0.3.2.06-GPU-Sidecar-Repair-Test.zip",
+  "archive_sha256": "f3024f37c7396d3c511bcefe50669b3e7c202d5ad1af8c9f09c924e1e96149d6",
+  "omitted_payloads": [
+    {
+      "path": "data/002b13405c4337a9.patch_3",
+      "bytes": 38676,
+      "sha256": "2dd77f774e9d809e1d5d3b7b3ba3f27de7bfe76ee641418579bcbe9fd1a3b5bc"
+    },
+    {
+      "path": "data/002b13405c4337a9.patch_3.gpu_resources",
+      "bytes": 10846672,
+      "sha256": "86c9c495a26f10f5d8252105aeb07ac2c81d46ffb217936e2342921686fc2994"
+    },
+    {
+      "path": "data/002b13405c4337a9.patch_3.stream",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "data/0edad8ddec238bd9.patch_1",
+      "bytes": 21660,
+      "sha256": "d3fac4a8fb2e1102b87f212e5405d5c653e8c7531de7e3e95045a566193bf960"
+    },
+    {
+      "path": "data/0edad8ddec238bd9.patch_1.gpu_resources",
+      "bytes": 4254416,
+      "sha256": "1871c87a054323f2aaaecb650682dd76c08d329583c3d13ed9264c91344c570e"
+    },
+    {
+      "path": "data/0edad8ddec238bd9.patch_1.stream",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "data/3b2c86dd5b316eb2.patch_0.gpu_resources",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "data/3b2c86dd5b316eb2.patch_0.stream",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "data/4709331e1a3c3ac9.patch_1",
+      "bytes": 23092,
+      "sha256": "349103ea0e945fc184581ebeeb3923ab31cd636aa9b12a9f072f81a86be08d2f"
+    },
+    {
+      "path": "data/4709331e1a3c3ac9.patch_1.gpu_resources",
+      "bytes": 6488598,
+      "sha256": "9a02eab22af47b497615ac4f47e5849b24796f8db8d332719aa201994884da6c"
+    },
+    {
+      "path": "data/4709331e1a3c3ac9.patch_1.stream",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "data/9ba626afa44a3aa3.patch_16",
+      "bytes": 71220,
+      "sha256": "cd4bec4cb3297ac194a7eb57792a443179456ba7948a4e945dd7d5e660cf2878"
+    },
+    {
+      "path": "data/9ba626afa44a3aa3.patch_16.gpu_resources",
+      "bytes": 22869668,
+      "sha256": "a7a3472939ded87de91f3651a56c5c022c17b880d025f89b86c1d284f83ee030"
+    },
+    {
+      "path": "data/9ba626afa44a3aa3.patch_16.stream",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "data/9ba626afa44a3aa3.patch_17",
+      "bytes": 21660,
+      "sha256": "e8f0643decc499e0824faba7df0cdb752125483622ee3d1c294294c41bb4edbc"
+    },
+    {
+      "path": "data/9ba626afa44a3aa3.patch_17.gpu_resources",
+      "bytes": 4254416,
+      "sha256": "1871c87a054323f2aaaecb650682dd76c08d329583c3d13ed9264c91344c570e"
+    },
+    {
+      "path": "data/9ba626afa44a3aa3.patch_17.stream",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "data/9ba626afa44a3aa3.patch_18",
+      "bytes": 43748,
+      "sha256": "93129540494af221580a14fc91791f584713d670ac559d8edbe097c8b325f09a"
+    },
+    {
+      "path": "data/9ba626afa44a3aa3.patch_18.gpu_resources",
+      "bytes": 10187976,
+      "sha256": "c992164e3a328cd0abee715774d57b4f61ba4b9e6b8cf461846dd128ed755f49"
+    },
+    {
+      "path": "data/9ba626afa44a3aa3.patch_18.stream",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "data/9e2a36eec5f4cbdd.patch_0",
+      "bytes": 1300,
+      "sha256": "898c7cd4d72a13c55d22cfdbfc6f951c9b34ff858772af2933b7b125bbbcda7a"
+    },
+    {
+      "path": "data/9e2a36eec5f4cbdd.patch_0.gpu_resources",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "data/9e2a36eec5f4cbdd.patch_0.stream",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "data/a66d7cf238070ca7.patch_1",
+      "bytes": 72196,
+      "sha256": "7021592fbd62b8d0f25d93647c1aeae65e784ead66d232c1901c5869d94470c0"
+    },
+    {
+      "path": "data/a66d7cf238070ca7.patch_1.gpu_resources",
+      "bytes": 22065760,
+      "sha256": "12389e5ca6481c9497bd5a95b28351c5469017c1e23355a568078e1c7f05cf75"
+    },
+    {
+      "path": "data/a66d7cf238070ca7.patch_1.stream",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "data/b2c627b3ba7e0c0a.patch_8.stream",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "data/c024a2e8ae639757.patch_8",
+      "bytes": 1204,
+      "sha256": "1ddb56fcb5d580122d9f48550af5081099c93ee6994ae57762fb5648290c0274"
+    },
+    {
+      "path": "data/c024a2e8ae639757.patch_8.gpu_resources",
+      "bytes": 8738224,
+      "sha256": "8520944b624deee18346a2f144d10f21b430e14e3324c1af541f574e8378e647"
+    },
+    {
+      "path": "data/c024a2e8ae639757.patch_8.stream",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "data/cd14e14c03dcd0d8.patch_0",
+      "bytes": 16632,
+      "sha256": "5fe7d900ff50d966983294af84232c46180321789ce32ae5831eb4dc89d3836e"
+    },
+    {
+      "path": "data/cd14e14c03dcd0d8.patch_0.gpu_resources",
+      "bytes": 895496,
+      "sha256": "d06cb700871768035683549e16e5892281de15fe233e2a25fe3e864ac5d57918"
+    },
+    {
+      "path": "data/cd14e14c03dcd0d8.patch_0.stream",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "data/d1968909ea085527.patch_1",
+      "bytes": 22908,
+      "sha256": "9316a55d12aa1cfab642c4286b47d117215a055e8d21a6ceafc494ddcf455454"
+    },
+    {
+      "path": "data/d1968909ea085527.patch_1.gpu_resources",
+      "bytes": 6071112,
+      "sha256": "2c76d5d99fffbd678dd04f927d3ecbc3602eea256893ddc62e4d4fbd1d0f2c16"
+    },
+    {
+      "path": "data/d1968909ea085527.patch_1.stream",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "data/dbd9381f9ea9788f.patch_1",
+      "bytes": 31604,
+      "sha256": "10faa34d3cccca0c7978409562ff396f5bccba39421e6b29ccb2eae3f715b026"
+    },
+    {
+      "path": "data/dbd9381f9ea9788f.patch_1.gpu_resources",
+      "bytes": 8216774,
+      "sha256": "d1c1535ace337a6a9604ad0804f9ca659c23a80f9203c00a120c7504e9763f0e"
+    },
+    {
+      "path": "data/dbd9381f9ea9788f.patch_1.stream",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "data/e829d44fb5653ec4.patch_0.gpu_resources",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "data/e829d44fb5653ec4.patch_0.stream",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "data/ebc7888cf3886e91.patch_1",
+      "bytes": 19004,
+      "sha256": "698fd73aa6feb110bb161600f38b9e8cf5d89ecf2be313f5f66df212098defdb"
+    },
+    {
+      "path": "data/ebc7888cf3886e91.patch_1.gpu_resources",
+      "bytes": 4813848,
+      "sha256": "667f7883467be85978676ac076eb62d5a14ccb880324afd43544f5bb8fb73ddc"
+    },
+    {
+      "path": "data/ebc7888cf3886e91.patch_1.stream",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "hellforge-recipe.literals",
+      "bytes": 535641141,
+      "sha256": "013f24a9fdd3a00aca636a28fc5121d178d994931297d3bc9698bcb804a7c8f8"
+    },
+    {
+      "path": "marin_guns.dll",
+      "bytes": 547840,
+      "sha256": "355f11354c5404d0540fde95a50b39ab608edcb55f1ad911443aceb83d1b9082"
+    }
+  ],
+  "assembly": "tools/assemble.py overlays the rebuilt DLL onto this exact original archive; assets are not embedded in this source ZIP."
+}

@@ -1,0 +1,306 @@
+{
+  "builds": [
+    {
+      "pack": "marin",
+      "version": "0.3.2.06",
+      "translation_units": 10,
+      "compile": "passed",
+      "dll": ".build\\marin\\marin_guns.dll",
+      "rebuilt_dll_sha256": "0647088b407e55711304ce18d78202529e48d223d8c31c143818e89594470ff4"
+    },
+    {
+      "pack": "marlon",
+      "version": "0.3.2.09",
+      "translation_units": 14,
+      "compile": "passed",
+      "dll": ".build\\marlon\\marlon_guns.dll",
+      "rebuilt_dll_sha256": "ef5ca95b2074e01d748681f7232525eb5bbe28ef2d3245b38f2707b3e04c9c3d"
+    },
+    {
+      "pack": "royal",
+      "version": "0.3.2.03",
+      "translation_units": 13,
+      "compile": "passed",
+      "dll": ".build\\royal\\royal_guns.dll",
+      "rebuilt_dll_sha256": "998aeee18155a65dbad6a72a7dcb8d817dc71c553809b180cdf9da5ed88c2118"
+    },
+    {
+      "pack": "attachments",
+      "version": "0.3.2.22",
+      "translation_units": 13,
+      "compile": "passed",
+      "dll": ".build\\attachments\\rearmed_attachments.dll",
+      "rebuilt_dll_sha256": "ff0eec56798a67c402501b15691682b6a0d7374ca28bb29af6a253cf95b0788c"
+    },
+    {
+      "pack": "freelancer",
+      "version": "0.3.2",
+      "translation_units": 9,
+      "compile": "passed",
+      "dll": ".build\\freelancer\\freelancer_guns.dll",
+      "rebuilt_dll_sha256": "8fa2519f97c1d1421ffb36b8eb612f096714b237ac3c61fbec9be9645e86863d"
+    },
+    {
+      "pack": "flash",
+      "version": "0.3.4",
+      "translation_units": 10,
+      "compile": "passed",
+      "dll": ".build\\flash\\flash_guns.dll",
+      "rebuilt_dll_sha256": "31a8a981b9aa7d09b3e5e8005a23a54fdfb0a49fb56816a852d794fc8f1a9053"
+    },
+    {
+      "pack": "ui-overhaul",
+      "version": "1.0.1",
+      "translation_units": 1,
+      "compile": "passed",
+      "dll": ".build\\ui-overhaul\\armoury_horizontal.dll",
+      "rebuilt_dll_sha256": "6058216810d26ebc43ad1f83e9ef51d10ad9d6f66a545cc8d10801f9db8065c4"
+    }
+  ],
+  "focused_tests": [
+    {
+      "pack": "marin",
+      "test": "tick_dispatch_test",
+      "args": [],
+      "result": "passed",
+      "output": "PASS: seven tasks use one successful SDK registration; callback order/context/dt retained; registration failure propagates, retry/dedup/ownership guards pass\n"
+    },
+    {
+      "pack": "marin",
+      "test": "verified_fields_test",
+      "args": [],
+      "result": "passed",
+      "output": "PASS: 200 fields need one lookup/read instead of 200; mismatches/bounds/types/read failures rejected; relocated rows re-resolved each pass; expected-value adapter retained\n"
+    },
+    {
+      "pack": "marlon",
+      "test": "tick_dispatch_test",
+      "args": [],
+      "result": "passed",
+      "output": "PASS: seven tasks use one successful SDK registration; callback order/context/dt retained; registration failure propagates, retry/dedup/ownership guards pass\n"
+    },
+    {
+      "pack": "marlon",
+      "test": "verified_fields_test",
+      "args": [],
+      "result": "passed",
+      "output": "PASS: 200 fields need one lookup/read instead of 200; mismatches/bounds/types/read failures rejected; relocated rows re-resolved each pass; expected-value adapter retained\n"
+    },
+    {
+      "pack": "royal",
+      "test": "tick_dispatch_test",
+      "args": [],
+      "result": "passed",
+      "output": "PASS: seven tasks use one successful SDK registration; callback order/context/dt retained; registration failure propagates, retry/dedup/ownership guards pass\n"
+    },
+    {
+      "pack": "royal",
+      "test": "verified_fields_test",
+      "args": [],
+      "result": "passed",
+      "output": "PASS: 200 fields need one lookup/read instead of 200; mismatches/bounds/types/read failures rejected; relocated rows re-resolved each pass; expected-value adapter retained\n"
+    },
+    {
+      "pack": "attachments",
+      "test": "preview_test",
+      "args": [],
+      "result": "passed",
+      "output": "PASS: real assembly adapter; both private GP31 keys at both UI callers; native/zero/non-UI pass-through; RCX/RDX/R8-R11/XMM0-5 preservation; model/code gates and one-time install\n"
+    },
+    {
+      "pack": "attachments",
+      "test": "preview_compose_test",
+      "args": [],
+      "result": "passed",
+      "output": "PASS: actual composition hook; GP paint preserved; two exact fixed hosts retain private GL after native deltas; only temporary model/kind bytes change; absent models and failed compositions unchanged\n"
+    },
+    {
+      "pack": "attachments",
+      "test": "child_guard_test",
+      "args": [],
+      "result": "passed",
+      "output": "PASS: reproduces native missing-child index; clears only owned runtime child link; valid, unreadable, foreign, absent/self links unchanged; rollback and code pin checked; native Wield arguments forwarded unchanged\n"
+    },
+    {
+      "pack": "attachments",
+      "test": "delta_test",
+      "args": [],
+      "result": "passed",
+      "output": "PASS: 28 SDK definitions, 61 private fields edit/reset; native deltas unchanged; model bindings, partial/no-host setup, malformed/NaN requests and vanilla exclusion\n"
+    },
+    {
+      "pack": "attachments",
+      "test": "delta_test",
+      "args": [
+        "partial"
+      ],
+      "result": "passed",
+      "output": "PASS: 13 SDK definitions, 24 private fields edit/reset; native deltas unchanged; model bindings, partial/no-host setup, malformed/NaN requests and vanilla exclusion\n"
+    },
+    {
+      "pack": "attachments",
+      "test": "delta_test",
+      "args": [
+        "partial",
+        "none"
+      ],
+      "result": "passed",
+      "output": "PASS: 0 SDK definitions, 0 private fields edit/reset; native deltas unchanged; model bindings, partial/no-host setup, malformed/NaN requests and vanilla exclusion\n"
+    },
+    {
+      "pack": "attachments",
+      "test": "behavior_test",
+      "args": [],
+      "result": "passed",
+      "output": "PASS: visible GP cost delta, fitted selector restoration, no double penalty, combination/removal, TYPE metadata regression and native-template isolation\n"
+    },
+    {
+      "pack": "attachments",
+      "test": "runtime_test",
+      "args": [],
+      "result": "passed",
+      "output": "PASS: two private launcher entities/projectiles, private incendiary damage/blast; four feed references, cross-variant alias refusal, gated publication, reload/timeout and stopped polling\n"
+    },
+    {
+      "pack": "attachments",
+      "test": "menu_test",
+      "args": [],
+      "result": "passed",
+      "output": "PASS: adaptive64/127cardbounds,66-cardacceptanceand128-cardrefusal;  read-only mismatch trace, host/log bounds;  optional mastery union, original/reward ownership unchanged, cache/reset, absent provider/weapon, duplicate suppression and 64-card bound\n"
+    },
+    {
+      "pack": "attachments",
+      "test": "registry_test",
+      "args": [],
+      "result": "passed",
+      "output": "PASS: exact drum/angled predicates and AR class; 9 magazine/24 launcher hosts; BR36/DMR/SMG/vanilla exclusions; manufacturer-file override, future carbine host, duplicate/invalid rejection and 16-host SDK batch bounds\n"
+    },
+    {
+      "pack": "attachments",
+      "test": "scope_rollout_test",
+      "args": [],
+      "result": "passed",
+      "output": "PASS: 28 eligible rifles/LMGs/standard2x SMGs, fixed16/12 SDK batches; Muster id retained; both Legacies and MG43C offered; sniper/native/unloaded/disabled-pack hosts excluded; saved scope ids stable across enabled pack sets\n"
+    },
+    {
+      "pack": "attachments",
+      "test": "native_menu_test",
+      "args": [],
+      "result": "passed",
+      "output": "PASS: 15 captured native menus; exact retained descriptors, native mastery ownership, mod-host exclusion, idempotence, alias rejection, bounds, every row/count write-failure rollback and argument forwarding\n"
+    },
+    {
+      "pack": "attachments",
+      "test": "labels_test",
+      "args": [],
+      "result": "passed",
+      "output": "PASS: local HE/WP labels, remote entity exclusion, unknown host/child/type protection, event size, one subscription, idempotence and failed-write rollback\n"
+    },
+    {
+      "pack": "attachments",
+      "test": "dune_scope_test",
+      "args": [],
+      "result": "passed",
+      "output": "PASS: Dune10x scope only on Lynx/Long Fuse/Overwatch/Ballista; matching pack and SDK-added host required; disabled/absent/native/DMR hosts excluded; native10x base and private unit path retained\n"
+    },
+    {
+      "pack": "attachments",
+      "test": "side_contract_test",
+      "args": [],
+      "result": "passed",
+      "output": "PASS: exact-host registration, independent side config, shared-hook startup validation, original row preservation, foreign forwarding and capacity guards\n"
+    },
+    {
+      "pack": "attachments",
+      "test": "side_control_test",
+      "args": [],
+      "result": "passed",
+      "output": "PASS: native rail control lane, three lights and underbarrel alone, network mode routing, launcher restoration, foreign pass-through, stale child and bounded maps\n"
+    },
+    {
+      "pack": "attachments",
+      "test": "side_preview_test",
+      "args": [],
+      "result": "passed",
+      "output": "PASS: cached side selection still rebuilds preview; baseline/opposite side preserved; recursion and foreign choices ignored\n"
+    },
+    {
+      "pack": "attachments",
+      "test": "side_rollout_test",
+      "args": [],
+      "result": "passed",
+      "output": "PASS: optional manufacturers, 34 exact hosts, no foreign leaks, four shared visual assets, independent readiness/save/selection and no SDK host-cap overflow\n"
+    },
+    {
+      "pack": "attachments",
+      "test": "grip_pose_test",
+      "args": [],
+      "result": "passed",
+      "output": "PASS: all three grip poses in both rollout groups; only private four-byte selector changes; native/model/kind/sentinels retained; repeat, foreign, alias and failure rollback checks\n"
+    },
+    {
+      "pack": "attachments",
+      "test": "side_paint_test",
+      "args": [],
+      "result": "passed",
+      "output": "PASS: both rail styles, eight unique paint aliases, native magazine preserved, default reset, lens excluded, capacity failure atomic\n"
+    },
+    {
+      "pack": "attachments",
+      "test": "side_paint_runtime_test",
+      "args": [],
+      "result": "passed",
+      "output": "PASS: exact Quorum host, native forwarding, both child styles, no lens changes, no repeated writes, foreign/stale child excluded\n"
+    },
+    {
+      "pack": "attachments",
+      "test": "side_model_records_test",
+      "args": [],
+      "result": "passed",
+      "output": "PASS: four owned accessory rows, donors untouched, idempotent, no shared/foreign/bad-pin writes, rollback on failure\n"
+    },
+    {
+      "pack": "attachments",
+      "test": "side_startup_test",
+      "args": [],
+      "result": "passed",
+      "output": "PASS: delayed/partial engine table, exact native pins, no early hooks, bounded polling and timeout, install once, no partial-chain retry, independent entity event order\n"
+    },
+    {
+      "pack": "freelancer",
+      "test": "tick_dispatch_test",
+      "args": [],
+      "result": "passed",
+      "output": "PASS: seven tasks use one successful SDK registration; callback order/context/dt retained; registration failure propagates, retry/dedup/ownership guards pass\n"
+    },
+    {
+      "pack": "freelancer",
+      "test": "verified_fields_test",
+      "args": [],
+      "result": "passed",
+      "output": "PASS: 200 fields need one lookup/read instead of 200; mismatches/bounds/types/read failures rejected; relocated rows re-resolved each pass; expected-value adapter retained\n"
+    },
+    {
+      "pack": "flash",
+      "test": "tick_dispatch_test",
+      "args": [],
+      "result": "passed",
+      "output": "PASS: seven tasks use one successful SDK registration; callback order/context/dt retained; registration failure propagates, retry/dedup/ownership guards pass\n"
+    },
+    {
+      "pack": "flash",
+      "test": "verified_fields_test",
+      "args": [],
+      "result": "passed",
+      "output": "PASS: 200 fields need one lookup/read instead of 200; mismatches/bounds/types/read failures rejected; relocated rows re-resolved each pass; expected-value adapter retained\n"
+    },
+    {
+      "pack": "ui-overhaul",
+      "test": "layout_test",
+      "args": [],
+      "result": "passed",
+      "output": ""
+    }
+  ],
+  "note": "No game or co-op session is launched. Other retained historical fixtures are supplied but not run by this profile."
+}

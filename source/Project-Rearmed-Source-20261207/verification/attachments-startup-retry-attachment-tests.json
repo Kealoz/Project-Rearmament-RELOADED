@@ -1,0 +1,269 @@
+[
+  {
+    "test": "preview_test",
+    "compile": 0,
+    "output": "",
+    "runs": [
+      {
+        "args": [],
+        "exit": 0,
+        "output": "PASS: real assembly adapter; both private GP31 keys at both UI callers; native/zero/non-UI pass-through; RCX/RDX/R8-R11/XMM0-5 preservation; model/code gates and one-time install\n"
+      }
+    ]
+  },
+  {
+    "test": "preview_compose_test",
+    "compile": 0,
+    "output": "",
+    "runs": [
+      {
+        "args": [],
+        "exit": 0,
+        "output": "PASS: actual composition hook; GP paint preserved; two exact fixed hosts retain private GL after native deltas; only temporary model/kind bytes change; absent models and failed compositions unchanged\n"
+      }
+    ]
+  },
+  {
+    "test": "child_guard_test",
+    "compile": 0,
+    "output": "",
+    "runs": [
+      {
+        "args": [],
+        "exit": 0,
+        "output": "PASS: reproduces native missing-child index; clears only owned runtime child link; valid, unreadable, foreign, absent/self links unchanged; rollback and code pin checked; native Wield arguments forwarded unchanged\n"
+      }
+    ]
+  },
+  {
+    "test": "delta_test",
+    "compile": 0,
+    "output": "",
+    "runs": [
+      {
+        "args": [],
+        "exit": 0,
+        "output": "PASS: 28 SDK definitions, 61 private fields edit/reset; native deltas unchanged; model bindings, partial/no-host setup, malformed/NaN requests and vanilla exclusion\n"
+      },
+      {
+        "args": [
+          "partial"
+        ],
+        "exit": 0,
+        "output": "PASS: 13 SDK definitions, 24 private fields edit/reset; native deltas unchanged; model bindings, partial/no-host setup, malformed/NaN requests and vanilla exclusion\n"
+      },
+      {
+        "args": [
+          "partial",
+          "none"
+        ],
+        "exit": 0,
+        "output": "PASS: 0 SDK definitions, 0 private fields edit/reset; native deltas unchanged; model bindings, partial/no-host setup, malformed/NaN requests and vanilla exclusion\n"
+      }
+    ]
+  },
+  {
+    "test": "behavior_test",
+    "compile": 0,
+    "output": "",
+    "runs": [
+      {
+        "args": [],
+        "exit": 0,
+        "output": "PASS: visible GP cost delta, fitted selector restoration, no double penalty, combination/removal, TYPE metadata regression and native-template isolation\n"
+      }
+    ]
+  },
+  {
+    "test": "runtime_test",
+    "compile": 0,
+    "output": "",
+    "runs": [
+      {
+        "args": [],
+        "exit": 0,
+        "output": "PASS: two private launcher entities/projectiles, private incendiary damage/blast; four feed references, cross-variant alias refusal, gated publication, reload/timeout and stopped polling\n"
+      }
+    ]
+  },
+  {
+    "test": "menu_test",
+    "compile": 0,
+    "output": "",
+    "runs": [
+      {
+        "args": [],
+        "exit": 0,
+        "output": "PASS: adaptive64/127cardbounds,66-cardacceptanceand128-cardrefusal;  read-only mismatch trace, host/log bounds;  optional mastery union, original/reward ownership unchanged, cache/reset, absent provider/weapon, duplicate suppression and 64-card bound\n"
+      }
+    ]
+  },
+  {
+    "test": "registry_test",
+    "compile": 0,
+    "output": "",
+    "runs": [
+      {
+        "args": [],
+        "exit": 0,
+        "output": "PASS: exact drum/angled predicates and AR class; 9 magazine/24 launcher hosts; BR36/DMR/SMG/vanilla exclusions; manufacturer-file override, future carbine host, duplicate/invalid rejection and 16-host SDK batch bounds\n"
+      }
+    ]
+  },
+  {
+    "test": "scope_rollout_test",
+    "compile": 0,
+    "output": "",
+    "runs": [
+      {
+        "args": [],
+        "exit": 0,
+        "output": "PASS: 28 eligible rifles/LMGs/standard2x SMGs, fixed16/12 SDK batches; Muster id retained; both Legacies and MG43C offered; sniper/native/unloaded/disabled-pack hosts excluded; saved scope ids stable across enabled pack sets\n"
+      }
+    ]
+  },
+  {
+    "test": "native_menu_test",
+    "compile": 0,
+    "output": "",
+    "runs": [
+      {
+        "args": [],
+        "exit": 0,
+        "output": "PASS: 15 captured native menus; exact retained descriptors, native mastery ownership, mod-host exclusion, idempotence, alias rejection, bounds, every row/count write-failure rollback and argument forwarding\n"
+      }
+    ]
+  },
+  {
+    "test": "labels_test",
+    "compile": 0,
+    "output": "",
+    "runs": [
+      {
+        "args": [],
+        "exit": 0,
+        "output": "PASS: local HE/WP labels, remote entity exclusion, unknown host/child/type protection, event size, one subscription, idempotence and failed-write rollback\n"
+      }
+    ]
+  },
+  {
+    "test": "dune_scope_test",
+    "compile": 0,
+    "output": "",
+    "runs": [
+      {
+        "args": [],
+        "exit": 0,
+        "output": "PASS: Dune10x scope only on Lynx/Long Fuse/Overwatch/Ballista; matching pack and SDK-added host required; disabled/absent/native/DMR hosts excluded; native10x base and private unit path retained\n"
+      }
+    ]
+  },
+  {
+    "test": "side_contract_test",
+    "compile": 0,
+    "output": "",
+    "runs": [
+      {
+        "args": [],
+        "exit": 0,
+        "output": "PASS: exact-host registration, independent side config, shared-hook startup validation, original row preservation, foreign forwarding and capacity guards\n"
+      }
+    ]
+  },
+  {
+    "test": "side_control_test",
+    "compile": 0,
+    "output": "",
+    "runs": [
+      {
+        "args": [],
+        "exit": 0,
+        "output": "PASS: native rail control lane, three lights and underbarrel alone, network mode routing, launcher restoration, foreign pass-through, stale child and bounded maps\n"
+      }
+    ]
+  },
+  {
+    "test": "side_preview_test",
+    "compile": 0,
+    "output": "",
+    "runs": [
+      {
+        "args": [],
+        "exit": 0,
+        "output": "PASS: cached side selection still rebuilds preview; baseline/opposite side preserved; recursion and foreign choices ignored\n"
+      }
+    ]
+  },
+  {
+    "test": "side_rollout_test",
+    "compile": 0,
+    "output": "",
+    "runs": [
+      {
+        "args": [],
+        "exit": 0,
+        "output": "PASS: optional manufacturers, 34 exact hosts, no foreign leaks, four shared visual assets, independent readiness/save/selection and no SDK host-cap overflow\n"
+      }
+    ]
+  },
+  {
+    "test": "grip_pose_test",
+    "compile": 0,
+    "output": "",
+    "runs": [
+      {
+        "args": [],
+        "exit": 0,
+        "output": "PASS: all three grip poses in both rollout groups; only private four-byte selector changes; native/model/kind/sentinels retained; repeat, foreign, alias and failure rollback checks\n"
+      }
+    ]
+  },
+  {
+    "test": "side_paint_test",
+    "compile": 0,
+    "output": "",
+    "runs": [
+      {
+        "args": [],
+        "exit": 0,
+        "output": "PASS: both rail styles, eight unique paint aliases, native magazine preserved, default reset, lens excluded, capacity failure atomic\n"
+      }
+    ]
+  },
+  {
+    "test": "side_paint_runtime_test",
+    "compile": 0,
+    "output": "",
+    "runs": [
+      {
+        "args": [],
+        "exit": 0,
+        "output": "PASS: exact Quorum host, native forwarding, both child styles, no lens changes, no repeated writes, foreign/stale child excluded\n"
+      }
+    ]
+  },
+  {
+    "test": "side_model_records_test",
+    "compile": 0,
+    "output": "",
+    "runs": [
+      {
+        "args": [],
+        "exit": 0,
+        "output": "PASS: four owned accessory rows, donors untouched, idempotent, no shared/foreign/bad-pin writes, rollback on failure\n"
+      }
+    ]
+  },
+  {
+    "test": "side_startup_test",
+    "compile": 0,
+    "output": "",
+    "runs": [
+      {
+        "args": [],
+        "exit": 0,
+        "output": "PASS: delayed/partial engine table, exact native pins, no early hooks, bounded polling and timeout, install once, no partial-chain retry, independent entity event order\n"
+      }
+    ]
+  }
+]

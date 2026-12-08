@@ -1,0 +1,12 @@
+{
+  "reference_archive": "Arms-Companies-Armoury-Overhaul-1.0.1-Test.zip",
+  "archive_sha256": "331b38b222706174d3935403499a3c71d8dbd94c71e885b4f505558d50105fc4",
+  "omitted_payloads": [
+    {
+      "path": "armoury_horizontal.dll",
+      "bytes": 244224,
+      "sha256": "94778e4f4c7e77f4a4f832da2d0f794ba2c89e453256903c030176a10977ad3a"
+    }
+  ],
+  "assembly": "tools/assemble.py overlays the rebuilt DLL onto this exact original archive; assets are not embedded in this source ZIP."
+}

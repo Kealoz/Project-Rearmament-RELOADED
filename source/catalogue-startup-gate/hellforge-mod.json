@@ -1,0 +1,10 @@
+{
+  "format": 1,
+  "id": "aaa.rearmed.catalogue-startup",
+  "name": "Catalogue Startup Gate (Experimental)",
+  "version": "0.1.0",
+  "description": "Experimental early state-creation gate for the HellForge 0.5 catalogue startup race. No content or stats changes. Keep existing menu protection enabled.",
+  "gameplay": true,
+  "coop": "shared",
+  "code": {"dll":"catalogue_startup_gate.dll","sdk":20,"prebuilt":true,"game":"25480438","live":false}
+}

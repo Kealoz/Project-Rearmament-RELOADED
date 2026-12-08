@@ -1,0 +1,16 @@
+{
+  "format": 1,
+  "id": "armscompanies.flash.rearmed",
+  "name": "Arms Companies - Flash Industries - Rearmed (Rifle + SMG Side Modules Test)",
+  "version": "0.3.5",
+  "description": "Finds its records in game tables HellForge has enlarged (many mod weapons loaded). F8 armory Trait 1-5 editable on this pack's weapons (saved, resettable; the pack's trait setup stays underneath). Otherwise as 0.3.4: Isolated shared left/right laser and flashlight rollout on 26 rifles and eight SMG variants; existing rails used where present, rail-backed modules elsewhere. Matching manufacturer/attachments candidates required.",
+  "gameplay": true,
+  "coop": "shared",
+  "code": {
+    "dll": "flash_guns.dll",
+    "sdk": 20,
+    "prebuilt": true,
+    "game": "25480438",
+    "live": false
+  }
+}

@@ -1,0 +1,4 @@
+static const uint64_t required_packages[]={0x047c26f2f11d253eull,0x2404fa21fe49c32dull,0x3b2c86dd5b316eb2ull,0x49f1972458f7ccecull,0x9ba626afa44a3aa3ull,0xdbd9381f9ea9788full};
+static const ModelRequirement required_models[]={{0x129e5fb1b13c2018ull,"LMG-48 optics_unit"},{0x3265dfd7e8f83d0bull,"LMG-48 magazine_unit"},{0x3c925a630d6f5d6cull,"AR-23L/GL optics_unit"},{0xc8ff0d5d43697836ull,"AR-23L magazine_unit"},{0x4d0bce79b58eb770ull,"AR-23L/GL magazine_unit"},{0x5477f55c4d894653ull,"AR-23L/GL launcher unit"},{0x5acc800c4bf09dd2ull,"AR-23L/GL unit"},{0x654a79d53fea9fbfull,"LMG-48 unit"},{0x756e3fdaca41cfcaull,"LMG-48 muzzle_unit"},{0x7b153e02ad22d12cull,"AR-23L/GL muzzle_unit"},{0x7e98e706c3042017ull,"AR-23L unit"},{0xd2af647cb38479c0ull,"AR-23L optics_unit"}};
+#define PACKAGE_COUNT 6u
+#define MODEL_COUNT 12u

@@ -1,0 +1,3 @@
+static const uint64_t required_models[]={0x1ccc1838cf7137c4ull,0xce5a33e0063824f1ull,0x177863efec0c9807ull,0xe6b6467135035059ull,0xf40dea68b213b005ull,0x71c83086a8c9b647ull,0x2d761a80bcbfe792ull,0x95c0c602e45971d8ull,0x015fac42745f6edfull,0x0cef9da5f925bfc1ull,0x4d5ddefa48e060abull,0x61f95e4f9c017712ull,0xac23c672723dce56ull,0xc967320425acfa36ull,0xe0a220bf2ab3211aull,0xed12336bfb9946b7ull};
+
+static const struct RequiredEffect {uint64_t type,key;} required_effects[]={{0x5f7203c8f280dab8ull,0x2d761a80bcbfe792ull},{0xa8193123526fad64ull,0x06bf32d3e39fd6dcull},{0xe0a48d0be9a7453full,0xeb725c39fc38b87cull}};
