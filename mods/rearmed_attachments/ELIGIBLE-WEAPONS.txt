@@ -1,0 +1,38 @@
+REARMED0.1.3 ELIGIBLE HOSTS
+
+MAGAZINES - native drum required
+marinkunzie: AR-52 Reclaimer
+marinkunzie: SAR-50 Whisperer
+marinkunzie: AR-25 Obliterator
+marinkunzie: SAR-38 Oppressor
+marinkunzie: AR-24MP Liberator
+marlon: AR-29 Pathfinder
+marlon: AR-46 Accord
+marlon: AR-74 Covenant
+royal: AR-23L Liberator Legacy
+
+REGULAR + INCENDIARY GP-31 - native angled grip required
+marinkunzie: AR-52 Reclaimer
+marinkunzie: BR-14L Magistrate
+marinkunzie: SAR-50 Whisperer
+marinkunzie: BR-36 Inflictor
+marinkunzie: AR-12 Hellhound
+marinkunzie: AR-25 Obliterator
+marinkunzie: SAR-38 Oppressor
+marinkunzie: AR-24MP Liberator
+marinkunzie: BR-70 Mandate
+marinkunzie: BR-36C Inflictor Carbine
+marinkunzie: BR-62H
+marlon: AR-29 Pathfinder
+marlon: HAR-12 Sanctioner
+marlon: ARM-95 Muster
+marlon: AR-70 Quorum
+marlon: AR-46 Accord
+marlon: AR-68 Surrenderer
+marlon: AR-74 Covenant
+royal: LMG-48 Resolute
+royal: AR-23L Liberator Legacy
+freelancer: HMG-31 Conqueror
+freelancer: AR-39 Detainment
+freelancer: AR-52B Redline
+freelancer: R-56 Spartan

@@ -1,0 +1,412 @@
+{
+  "format": 1,
+  "patches": [
+    {
+      "package": "trio/rearmed/flash/guns_dependencies",
+      "load": "session",
+      "resources": [
+        {
+          "type": "animation",
+          "include": [
+            "0x00895BCD459ED028",
+            "0x010F81347A972FAD",
+            "0x04FEFDECFF49D232",
+            "0x05DF99885DC332A8",
+            "0x071BE8993DF110FC",
+            "0x09B057B534E37FC7",
+            "0x0B97D79FAB0B5FF9",
+            "0x0CCE7FF6AB603F5C",
+            "0x0CF33D01962DA74D",
+            "0x1571A0040F41D7DC",
+            "0x180F9C2EE48DE416",
+            "0x18A0A1C08B544CCA",
+            "0x1AB14F7461C8BEEF",
+            "0x1B25184A83B12809",
+            "0x1C5E1376F2B3EEA0",
+            "0x1EA9D2734F34417F",
+            "0x1F5CFE6510AD8360",
+            "0x1FF725E9F51192A5",
+            "0x221563426A0B51CC",
+            "0x241588BCDC7E0214",
+            "0x28DC80A19DF50BEC",
+            "0x3122BEBE05720958",
+            "0x319DAA2F5B474655",
+            "0x3AA25DED60044564",
+            "0x3B8A8394DA9A0766",
+            "0x452A79071BD3D05F",
+            "0x501323537DB79963",
+            "0x52C4F4F570CAE301",
+            "0x53B09C8FA95C1760",
+            "0x561BC857C5107C59",
+            "0x56201E2ADCC65CA1",
+            "0x5CAFB34A630D9FEF",
+            "0x61A2ADACE89C1EE0",
+            "0x66A3BB17FFB2440C",
+            "0x67ABD056C322B4D7",
+            "0x6A7D5F5BCCD78C48",
+            "0x78E62D4D497C8183",
+            "0x7D22350694A3DC14",
+            "0x91971D59E1E08DD6",
+            "0x9D51C38804EA5CF5",
+            "0x9DB9812139E4D67A",
+            "0x9EAEE84ADC050BFE",
+            "0x9F04973CCEDF3EF2",
+            "0xA347BE650B430DF7",
+            "0xA5C79607D3B82092",
+            "0xA69D3D59A6AFAC89",
+            "0xA73F4A15862F05B1",
+            "0xAAC023FDCF5832B5",
+            "0xB3E8469CE50E6FA5",
+            "0xB60161EFD51AC456",
+            "0xB77315A314286A3C",
+            "0xBAA6617D297450CA",
+            "0xBAE5BECFFC0AB332",
+            "0xC39726F138C7B997",
+            "0xC56EF91DF02AB744",
+            "0xC7D2CBC8C87DDF53",
+            "0xCC3C8E98BBD178BB",
+            "0xD5DE16FEBCCCB43B",
+            "0xD89F3F7930AA9870",
+            "0xDEB6617B01C008C8",
+            "0xE19F38934A6BE7EA",
+            "0xE71669A84A006986",
+            "0xEADC936FA89E4009",
+            "0xECA5C41D8EF46165",
+            "0xEEDCBDDA3BECF2C2",
+            "0xFF7AB5783DE57C45"
+          ]
+        },
+        {
+          "type": "geometry_group",
+          "include": [
+            "0x89D9029BD76599E6"
+          ]
+        },
+        {
+          "type": "material",
+          "include": [
+            "0x00DD040EC2EBA9AF",
+            "0x08EF612BD25100E3",
+            "0x108F49AD49644FDA",
+            "0x125D585889A0CFBA",
+            "0x1587479DDB5BAADD",
+            "0x18012B873A8932D3",
+            "0x20CAB97A40D12B05",
+            "0x2174759F96A08B61",
+            "0x2659A0B89D51D5A8",
+            "0x267D45F1073354F5",
+            "0x2D488B210A54DF9D",
+            "0x2FFCD5E53CEE850F",
+            "0x47FCA629906E36EA",
+            "0x51D2074048AFF1E3",
+            "0x56DF7FD940EFBCB6",
+            "0x56F5D52F2B8D4502",
+            "0x5990E5EFBCA8AE21",
+            "0x5E22E32E72A4F0C6",
+            "0x63558319D20E0014",
+            "0x6B9F33361B025760",
+            "0x70CD11D0BB7DBD9E",
+            "0x71C35DBB929BF681",
+            "0x731C19E0B30F79E4",
+            "0x76FAEB209C201078",
+            "0x7E4BA032A0F43029",
+            "0x8088FAF8F456799F",
+            "0x84B327056BAF1C6D",
+            "0x8C53FBB8B1F83430",
+            "0x8CFF9D11BDF20744",
+            "0x8D197BFB4F7E95FC",
+            "0x9392BEE6B96D3616",
+            "0x9548D9F0452104DC",
+            "0x97AD74FA4FD73362",
+            "0xA7DC9FB317F49ECC",
+            "0xAAE6D28D0F5FBC03",
+            "0xB360ABF52CA6758C",
+            "0xB9A309411C65B8B9",
+            "0xBD9F55DB44820994",
+            "0xC38FEABDECF0CE5B",
+            "0xC53E54CB356E3EDC",
+            "0xC9EF8AD9A2BBAE84",
+            "0xCBBF07642B8FAD38",
+            "0xDDAA95E612F4468F",
+            "0xDED20067E81BFC4F",
+            "0xE45F9D0B4EA001DD",
+            "0xF3B59C2CABCB4509",
+            "0xF8CB6E4EAF1B5462"
+          ]
+        },
+        {
+          "type": "particles",
+          "include": [
+            "0x0020E32B38B774DC",
+            "0x20E05BCA458A39E8",
+            "0x36E235816805C17E",
+            "0x38E7D030D9BA0E71",
+            "0x39D06AE9A02CF0D5",
+            "0x3F3FF771BE9ED5CB",
+            "0x598D2DD2808A6073",
+            "0x5AE9276989F2BD5E",
+            "0x62E478ACF4347B9C",
+            "0x6B9572AC0F687394",
+            "0x6EC425BB2B2CAAD6",
+            "0x76A8B63EB062A854",
+            "0x7FDD884ECD57231B",
+            "0xC612539E2A7E1B76",
+            "0xF1E946CABA31A231"
+          ]
+        },
+        {
+          "type": "texture",
+          "include": [
+            "0x01E3747D9C4356FE",
+            "0x11D16B39328ABF82",
+            "0x147F4F3D488EDE72",
+            "0x14BA5100C84F8A37",
+            "0x17C4075F57E4211A",
+            "0x197FEA5FB99B9C86",
+            "0x2486992ED5B62E05",
+            "0x261520C2F9F9D3FE",
+            "0x266BADF1064E317B",
+            "0x29FA644B75C2E178",
+            "0x35FBD863FC1B20A3",
+            "0x38EA91A61D274BEE",
+            "0x3943B90C69B735FD",
+            "0x3AA72086426BFC3C",
+            "0x3AD10277A0C29486",
+            "0x3DFC6EA65E0EFB43",
+            "0x44CAC0BEFB895445",
+            "0x46DA18C25C963D78",
+            "0x4F685484CA0E26A6",
+            "0x52CCA27F4FE69361",
+            "0x5571C0819F87A077",
+            "0x5A68FF041C5FFC8E",
+            "0x5D738CBAD53893BD",
+            "0x6A6598587D4BC8F5",
+            "0x6D61CBE15DF183F3",
+            "0x6FC89324DEFB593C",
+            "0x70B34AFEB8915FFE",
+            "0x731C19E0B30F79E4",
+            "0x79588351561116CA",
+            "0x7B3E68F1837B5730",
+            "0x7DB10F0A89343DC7",
+            "0x86FEE58B368E6143",
+            "0x8754BC13ABC6B520",
+            "0x8D197BFB4F7E95FC",
+            "0x948A453AF94F6D90",
+            "0x9663CB9F725507F4",
+            "0x9879FE7F28234491",
+            "0x9B0E43D00966B11F",
+            "0x9B75493F9E198FE2",
+            "0x9C5191FB9EEA4BF7",
+            "0x9EC1A9B1FA90CB50",
+            "0xA1B0E80FD783B94F",
+            "0xA77FE193C439C83F",
+            "0xA82E6CF51FA31C88",
+            "0xADE1BA7C2C6FACE1",
+            "0xB20BBCC0F923D57D",
+            "0xBCDD8A2DC75DE0E8",
+            "0xBE376B2B07A5A360",
+            "0xBFEFC8B1B381A00F",
+            "0xC027DB7C9F29F232",
+            "0xC3396D9CDAD1573D",
+            "0xC5BDA17646F5F16F",
+            "0xC676411366D6912B",
+            "0xC9CD9302C3C04861",
+            "0xCD99DE933835E6D5",
+            "0xCF0CC31B981786C9",
+            "0xD158A9B38449B855",
+            "0xD1C943C12A564150",
+            "0xD546E198D3A357DB",
+            "0xD5ED357196AC96E7",
+            "0xDB7F3799276957B6",
+            "0xDC23CD776287ED17",
+            "0xDF4AB180D6C835C4",
+            "0xE127474C8344280D",
+            "0xE1D8A1C2E1D1F9FD",
+            "0xE21128CA48E27A13",
+            "0xE3623D15EC0A9471",
+            "0xE703C134E7BADA38",
+            "0xF37A4E756300AB32",
+            "0xF48B19C0A6BA9889",
+            "0xF4EF9BEF746C4944",
+            "0xF542E41F8A1295AD",
+            "0xF8B2508E99FB9F28",
+            "0xFFAD596077D0C111"
+          ]
+        },
+        {
+          "type": "unit",
+          "include": [
+            "0x20E05BCA458A39E8",
+            "0x2F394D3F3119A005",
+            "0x36E235816805C17E",
+            "0x4FD8795ED60F5579",
+            "0x6B9572AC0F687394",
+            "0x7FDD884ECD57231B",
+            "0x861E454D17594BA4",
+            "0x8ACCD57C491B484E",
+            "0x92B70EDDFA065A49",
+            "0xA6CD8A90185B6567",
+            "0xC6ADB2DF9F7A7E76",
+            "0xDA00389F72E3746C",
+            "0xFA6F926A77B78B55",
+            "0x6D54652EE217D712"
+          ]
+        },
+        {
+          "type": "wwise_bank",
+          "include": [
+            "0x141D2931DE9CFCD0",
+            "0x1E7853DA5625B45B",
+            "0x31FFF2B519E2AB2D",
+            "0x36B835F98BDF3245",
+            "0x44A8AEE95B675B0C",
+            "0x4548E796B4A61947",
+            "0x581CE6FD20545509",
+            "0x67B7C79145B78687",
+            "0x88E4D84F138851AC",
+            "0x98CDEF218ECAA1C5",
+            "0xAED0FEEDFBD36010",
+            "0xC46839EC01F13446",
+            "0xD1549E61C0BA6864",
+            "0xDA07E3C6EA011336",
+            "0xEA70BD0C5395A487"
+          ]
+        },
+        {
+          "type": "wwise_dep",
+          "include": [
+            "0x141D2931DE9CFCD0",
+            "0x1E7853DA5625B45B",
+            "0x31FFF2B519E2AB2D",
+            "0x36B835F98BDF3245",
+            "0x44A8AEE95B675B0C",
+            "0x4548E796B4A61947",
+            "0x581CE6FD20545509",
+            "0x67B7C79145B78687",
+            "0x88E4D84F138851AC",
+            "0x98CDEF218ECAA1C5",
+            "0xAED0FEEDFBD36010",
+            "0xC46839EC01F13446",
+            "0xD1549E61C0BA6864",
+            "0xDA07E3C6EA011336",
+            "0xEA70BD0C5395A487"
+          ]
+        },
+        {
+          "type": "wwise_stream",
+          "include": [
+            "0x0FC7D214B569B77E",
+            "0x34790C5881095EAC",
+            "0x470EC58524247A7E",
+            "0x5B94004D8EBBBF5E",
+            "0x89D7AA68EC1979C6",
+            "0xE41EBEA75702929C",
+            "0xE869E9ACF43425C0",
+            "0xEBA3ACE3D81A4553",
+            "0xFEE83705112C8779"
+          ]
+        },
+        {
+          "type": "material",
+          "copy": "0x731C19E0B30F79E4",
+          "name": "armscompanies/flash/pistol/hud",
+          "replace": [
+            {
+              "from": "0x731C19E0B30F79E4",
+              "to": "armscompanies/flash/pistol/hud"
+            }
+          ]
+        },
+        {
+          "texture": "icons/pistol-new.png",
+          "name": "armscompanies/flash/pistol/hud",
+          "format": "bc3"
+        },
+        {
+          "type": "material",
+          "copy": "0x731C19E0B30F79E4",
+          "name": "armscompanies/flash/amr/hud",
+          "replace": [
+            {
+              "from": "0x731C19E0B30F79E4",
+              "to": "armscompanies/flash/amr/hud"
+            }
+          ]
+        },
+        {
+          "texture": "icons/amr-new.png",
+          "name": "armscompanies/flash/amr/hud",
+          "format": "bc3"
+        },
+        {
+          "icon": "icons/amr-call.png",
+          "name": "armscompanies/flash/amr/call_icon",
+          "prepare": "auto"
+        },
+        {
+          "type": "bones",
+          "include": [
+            "0x6D54652EE217D712"
+          ]
+        }
+      ]
+    },
+    {
+      "package": "armscompanies/flash/hud_sprite_pages",
+      "load": "session",
+      "resources": [
+        {
+          "icon": "icons/hud-sprites/00.png",
+          "name": "armscompanies/flash/hud_sprite_pages/page/e32a0e8a5c67a8b1",
+          "prepare": "image"
+        },
+        {
+          "icon": "icons/hud-sprites/01.png",
+          "name": "armscompanies/flash/hud_sprite_pages/page/5706d133e1382918",
+          "prepare": "image"
+        },
+        {
+          "icon": "icons/hud-sprites/02.png",
+          "name": "armscompanies/flash/hud_sprite_pages/page/46ca37294c56ed4b",
+          "prepare": "image"
+        },
+        {
+          "icon": "icons/hud-sprites/03.png",
+          "name": "armscompanies/flash/hud_sprite_pages/page/e1b371150c90a20b",
+          "prepare": "image"
+        },
+        {
+          "icon": "icons/hud-sprites/04.png",
+          "name": "armscompanies/flash/hud_sprite_pages/page/3272952ef3f12bf9",
+          "prepare": "image"
+        },
+        {
+          "icon": "icons/hud-sprites/05.png",
+          "name": "armscompanies/flash/hud_sprite_pages/page/df3ad496d6cce6cf",
+          "prepare": "image"
+        },
+        {
+          "icon": "icons/hud-sprites/06.png",
+          "name": "armscompanies/flash/hud_sprite_pages/page/63d4cbb5c899148f",
+          "prepare": "image"
+        },
+        {
+          "icon": "icons/hud-sprites/07.png",
+          "name": "armscompanies/flash/hud_sprite_pages/page/bf0dcc080df37be4",
+          "prepare": "image"
+        }
+      ]
+    },
+    {
+      "package": "armscompanies/flash/executioner/hud_resources",
+      "load": "session",
+      "resources": [
+        {
+          "icon": "icons/executioner-hud-page.png",
+          "name": "armscompanies/flash/executioner/hud_page",
+          "prepare": "image"
+        }
+      ]
+    }
+  ]
+}

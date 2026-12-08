@@ -1,0 +1,72 @@
+SHARED REARMED ATTACHMENT REGISTRY v1
+
+
+
+The attachment pack reads our enabled manufacturer mods once during mod init.
+
+A manufacturer may provide rearmed-attachment-registry.tsv at its ZIP root.
+
+Each line: weapon_id class native_drum_id native_angled_grip_id
+
+IDs are hexadecimal, class is decimal. Class 1 means Assault Rifle; 0 excludes.
+
+Use zero where that option is not actually offered. Lines beginning # are notes.
+
+
+
+Example (use your own registered item ID):
+
+12345678 1 df4f1322 bf35eff8
+
+
+
+The native drum IDs supported are df4f1322, 6af47a1d and b71e1c41.
+
+Angled-grip IDs: bf35eff8, 000586ad (laser) and fca1f6ae (advanced).
+
+This declares ACTUAL offered native options, not merely available slot types.
+
+Keep each ID unique. Unknown fields, duplicate IDs, invalid donors and overlong
+
+files are rejected. An empty file deliberately disables that manufacturer's
+
+fallback magazine/launcher eligibility. Suppressor offers remain unchanged.
+
+
+
+The file replaces that manufacturer's compiled fallback completely, so include
+
+all its weapons. Examples for the current five packs are in registry-examples.
+
+Current packs without files use fallbacks generated from their exact private
+
+attachment policies, translated back to the original native item IDs.
+
+
+
+Only arsenal.rearmed.* manufacturer mods are read. SDK weapon_entity must
+
+recognise the host; vanilla IDs cannot be targeted. Manufacturer IDs must sort
+
+before arsenal.rearmed.zz-attachments so their add_weapon calls run first.
+
+
+
+Eligibility: class1 + native drum => all three new magazines; class1 + native
+
+angled grip => regular and incendiary GP-31. Removing an offer in a future
+
+manufacturer file removes eligibility rather than inheriting stale fallback.
+
+
+
+SDK limit: 16 hosts per declaration. Two stable batches allow 32 hosts per drum
+
+family and 32 launcher hosts; overflow fails setup rather than corrupting a list.
+
+All co-op peers need the same pack versions and registry files. New eligible
+
+rifles within those bounds need no attachment-DLL patch; update the owning pack's
+
+registry along with its normal native choices. No runtime combat scanning.
+

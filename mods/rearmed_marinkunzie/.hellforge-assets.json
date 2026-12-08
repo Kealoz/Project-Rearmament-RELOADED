@@ -1,0 +1,281 @@
+{
+  "format": 1,
+  "recipe": {
+    "size": 134038,
+    "written": 639315917340000000
+  },
+  "literals": {
+    "size": 535641141,
+    "written": 639315917340000000
+  },
+  "files": {
+    "data/002b13405c4337a9.patch_2": {
+      "size": 75008,
+      "written": 639321849831971290
+    },
+    "data/002b13405c4337a9.patch_2.gpu_resources": {
+      "size": 13037584,
+      "written": 639321849832119855
+    },
+    "data/002b13405c4337a9.patch_2.stream": {
+      "size": 5679840,
+      "written": 639321849832180360
+    },
+    "data/0089bbe3e284fcaa.patch_0": {
+      "size": 223664,
+      "written": 639321849832196695
+    },
+    "data/0089bbe3e284fcaa.patch_0.gpu_resources": {
+      "size": 19569760,
+      "written": 639321849832394673
+    },
+    "data/0089bbe3e284fcaa.patch_0.stream": {
+      "size": 14680288,
+      "written": 639321849832547263
+    },
+    "data/047c26f2f11d253e.patch_0": {
+      "size": 7561084,
+      "written": 639321849833065253
+    },
+    "data/047c26f2f11d253e.patch_0.gpu_resources": {
+      "size": 45707556,
+      "written": 639321849833540585
+    },
+    "data/047c26f2f11d253e.patch_0.stream": {
+      "size": 21845664,
+      "written": 639321849833770125
+    },
+    "data/0b831a7dd55e8736.patch_0": {
+      "size": 112688,
+      "written": 639321849833785293
+    },
+    "data/0b831a7dd55e8736.patch_0.gpu_resources": {
+      "size": 6651862,
+      "written": 639321849833861057
+    },
+    "data/0b831a7dd55e8736.patch_0.stream": {
+      "size": 7187232,
+      "written": 639321849833953404
+    },
+    "data/0edad8ddec238bd9.patch_0": {
+      "size": 90704,
+      "written": 639321849833953404
+    },
+    "data/0edad8ddec238bd9.patch_0.gpu_resources": {
+      "size": 11020176,
+      "written": 639321849834091680
+    },
+    "data/0edad8ddec238bd9.patch_0.stream": {
+      "size": 19049408,
+      "written": 639321849834305145
+    },
+    "data/2a5298e1c2f70c82.patch_0": {
+      "size": 145136,
+      "written": 639321849834320270
+    },
+    "data/2a5298e1c2f70c82.patch_0.gpu_resources": {
+      "size": 16396912,
+      "written": 639321849834489791
+    },
+    "data/2a5298e1c2f70c82.patch_0.stream": {
+      "size": 16427888,
+      "written": 639321849834672697
+    },
+    "data/3b2c86dd5b316eb2.patch_0": {
+      "size": 5374379,
+      "written": 639321849834748450
+    },
+    "data/44dd33af0ef2b0d1.patch_0": {
+      "size": 71456,
+      "written": 639321849834748450
+    },
+    "data/44dd33af0ef2b0d1.patch_0.gpu_resources": {
+      "size": 11209146,
+      "written": 639321849834870658
+    },
+    "data/44dd33af0ef2b0d1.patch_0.stream": {
+      "size": 19748448,
+      "written": 639321849835099949
+    },
+    "data/4709331e1a3c3ac9.patch_0": {
+      "size": 216992,
+      "written": 639321849835099949
+    },
+    "data/4709331e1a3c3ac9.patch_0.gpu_resources": {
+      "size": 47502974,
+      "written": 639321849835617785
+    },
+    "data/4709331e1a3c3ac9.patch_0.stream": {
+      "size": 13107412,
+      "written": 639321849835755279
+    },
+    "data/49f1972458f7ccec.patch_0": {
+      "size": 16328560,
+      "written": 639321849836662272
+    },
+    "data/49f1972458f7ccec.patch_0.gpu_resources": {
+      "size": 23466894,
+      "written": 639321849836920498
+    },
+    "data/49f1972458f7ccec.patch_0.stream": {
+      "size": 28137280,
+      "written": 639321849837210328
+    },
+    "data/a37891d879cb3b1d.patch_0": {
+      "size": 77968,
+      "written": 639321849837225485
+    },
+    "data/a37891d879cb3b1d.patch_0.gpu_resources": {
+      "size": 12955480,
+      "written": 639321849837363005
+    },
+    "data/a37891d879cb3b1d.patch_0.stream": {
+      "size": 8825696,
+      "written": 639321849837454918
+    },
+    "data/a66d7cf238070ca7.patch_0": {
+      "size": 217408,
+      "written": 639321849837470037
+    },
+    "data/a66d7cf238070ca7.patch_0.gpu_resources": {
+      "size": 31612744,
+      "written": 639321849837801493
+    },
+    "data/a66d7cf238070ca7.patch_0.stream": {
+      "size": 19399040,
+      "written": 639321849838031508
+    },
+    "data/b2c627b3ba7e0c0a.patch_8": {
+      "size": 596,
+      "written": 639321849838046631
+    },
+    "data/b2c627b3ba7e0c0a.patch_8.gpu_resources": {
+      "size": 1398128,
+      "written": 639321849838092170
+    },
+    "data/b47514ae19a494f0.patch_0": {
+      "size": 80672,
+      "written": 639321849838107370
+    },
+    "data/b47514ae19a494f0.patch_0.gpu_resources": {
+      "size": 8861624,
+      "written": 639321849838214735
+    },
+    "data/b47514ae19a494f0.patch_0.stream": {
+      "size": 10485920,
+      "written": 639321849838320768
+    },
+    "data/ba40a2814d01bda0.patch_0": {
+      "size": 122224,
+      "written": 639321849838336844
+    },
+    "data/ba40a2814d01bda0.patch_0.gpu_resources": {
+      "size": 13721896,
+      "written": 639321849838483255
+    },
+    "data/ba40a2814d01bda0.patch_0.stream": {
+      "size": 19923248,
+      "written": 639321849838698007
+    },
+    "data/d1968909ea085527.patch_0": {
+      "size": 102912,
+      "written": 639321849838713129
+    },
+    "data/d1968909ea085527.patch_0.gpu_resources": {
+      "size": 13230156,
+      "written": 639321849838845742
+    },
+    "data/d1968909ea085527.patch_0.stream": {
+      "size": 14702240,
+      "written": 639321849839013779
+    },
+    "data/dbd9381f9ea9788f.patch_0": {
+      "size": 165436,
+      "written": 639321849839013779
+    },
+    "data/dbd9381f9ea9788f.patch_0.gpu_resources": {
+      "size": 37763718,
+      "written": 639321849839405504
+    },
+    "data/dbd9381f9ea9788f.patch_0.stream": {
+      "size": 14505472,
+      "written": 639321849839573315
+    },
+    "data/e829d44fb5653ec4.patch_0": {
+      "size": 2075542,
+      "written": 639321849839680596
+    },
+    "data/ebc7888cf3886e91.patch_0": {
+      "size": 93680,
+      "written": 639321849839680596
+    },
+    "data/ebc7888cf3886e91.patch_0.gpu_resources": {
+      "size": 13125616,
+      "written": 639321849839833657
+    },
+    "data/ebc7888cf3886e91.patch_0.stream": {
+      "size": 18787344,
+      "written": 639321849840048174
+    },
+    "data/2404fa21fe49c32d.patch_1": {
+      "size": 108640,
+      "written": 639321849840078391
+    },
+    "data/2404fa21fe49c32d.patch_1.gpu_resources": {
+      "size": 15801216,
+      "written": 639321849840291628
+    },
+    "data/2404fa21fe49c32d.patch_1.stream": {
+      "size": 16690192,
+      "written": 639321849840489490
+    },
+    "data/002b13405c4337a9.patch_0": {
+      "size": 573728,
+      "written": 639321849840520858
+    },
+    "data/002b13405c4337a9.patch_0.gpu_resources": {
+      "size": 239161024,
+      "written": 639321849842978066
+    },
+    "data/002b13405c4337a9.patch_0.stream": {
+      "size": 9973536,
+      "written": 639321849843084232
+    },
+    "data/2a5298e1c2f70c82.patch_8": {
+      "size": 108960,
+      "written": 639321849843100717
+    },
+    "data/2a5298e1c2f70c82.patch_8.gpu_resources": {
+      "size": 20823296,
+      "written": 639321849843328456
+    },
+    "data/2a5298e1c2f70c82.patch_8.stream": {
+      "size": 22457280,
+      "written": 639321849843558797
+    },
+    "data/9ba626afa44a3aa3.patch_0": {
+      "size": 26513360,
+      "written": 639321849844365057
+    },
+    "data/9ba626afa44a3aa3.patch_0.gpu_resources": {
+      "size": 276397184,
+      "written": 639321849847171834
+    },
+    "data/9ba626afa44a3aa3.patch_0.stream": {
+      "size": 210723424,
+      "written": 639321849849305099
+    },
+    "data/9ba626afa44a3aa3.patch_15": {
+      "size": 112336,
+      "written": 639321849849320225
+    },
+    "data/9ba626afa44a3aa3.patch_15.gpu_resources": {
+      "size": 29863168,
+      "written": 639321849855284325
+    },
+    "data/9ba626afa44a3aa3.patch_15.stream": {
+      "size": 21496112,
+      "written": 639321849855528529
+    }
+  }
+}

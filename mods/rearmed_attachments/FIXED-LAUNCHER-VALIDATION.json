@@ -1,0 +1,177 @@
+{
+  "baseline": "Rearmed-Attachments-0.3.2.13-Underbarrel-Rollout-Test.zip",
+  "version": "0.3.2.14",
+  "changedExistingFiles": [
+    "hellforge-mod.json",
+    "rearmed_attachments.dll"
+  ],
+  "assetsAndGameplayDefinitionsUnchanged": true,
+  "fixedHosts": [
+    "AR-23L/GL Legacy Grenadier",
+    "SMG-45GL Insinuator"
+  ],
+  "scope": "Read-only model-reference adapter at two pinned Armoury callers; post-compose repairs only exact two private hosts and temporary model/kind bytes; optional model record checks; no owning component/profile writes",
+  "tests": [
+    {
+      "test": "preview_test",
+      "compile": 0,
+      "output": "",
+      "runs": [
+        {
+          "args": [],
+          "exit": 0,
+          "output": "PASS: real assembly adapter; both private GP31 keys at both UI callers; native/zero/non-UI pass-through; RCX/RDX/R8-R11/XMM0-5 preservation; model/code gates and one-time install\n"
+        }
+      ]
+    },
+    {
+      "test": "preview_compose_test",
+      "compile": 0,
+      "output": "",
+      "runs": [
+        {
+          "args": [],
+          "exit": 0,
+          "output": "PASS: actual composition hook; GP paint preserved; two exact fixed hosts retain private GL after native deltas; only temporary model/kind bytes change; absent models and failed compositions unchanged\n"
+        }
+      ]
+    },
+    {
+      "test": "child_guard_test",
+      "compile": 0,
+      "output": "",
+      "runs": [
+        {
+          "args": [],
+          "exit": 0,
+          "output": "PASS: reproduces native missing-child index; clears only owned runtime child link; valid, unreadable, foreign, absent/self links unchanged; rollback and code pin checked; native Wield arguments forwarded unchanged\n"
+        }
+      ]
+    },
+    {
+      "test": "delta_test",
+      "compile": 0,
+      "output": "",
+      "runs": [
+        {
+          "args": [],
+          "exit": 0,
+          "output": "PASS: 28 SDK definitions, 61 private fields edit/reset; native deltas unchanged; model bindings, partial/no-host setup, malformed/NaN requests and vanilla exclusion\n"
+        },
+        {
+          "args": [
+            "partial"
+          ],
+          "exit": 0,
+          "output": "PASS: 13 SDK definitions, 24 private fields edit/reset; native deltas unchanged; model bindings, partial/no-host setup, malformed/NaN requests and vanilla exclusion\n"
+        },
+        {
+          "args": [
+            "partial",
+            "none"
+          ],
+          "exit": 0,
+          "output": "PASS: 0 SDK definitions, 0 private fields edit/reset; native deltas unchanged; model bindings, partial/no-host setup, malformed/NaN requests and vanilla exclusion\n"
+        }
+      ]
+    },
+    {
+      "test": "behavior_test",
+      "compile": 0,
+      "output": "",
+      "runs": [
+        {
+          "args": [],
+          "exit": 0,
+          "output": "PASS: visible GP cost delta, fitted selector restoration, no double penalty, combination/removal, TYPE metadata regression and native-template isolation\n"
+        }
+      ]
+    },
+    {
+      "test": "runtime_test",
+      "compile": 0,
+      "output": "",
+      "runs": [
+        {
+          "args": [],
+          "exit": 0,
+          "output": "PASS: two private launcher entities/projectiles, private incendiary damage/blast; four feed references, cross-variant alias refusal, gated publication, reload/timeout and stopped polling\n"
+        }
+      ]
+    },
+    {
+      "test": "menu_test",
+      "compile": 0,
+      "output": "",
+      "runs": [
+        {
+          "args": [],
+          "exit": 0,
+          "output": "PASS: adaptive64/127cardbounds,66-cardacceptanceand128-cardrefusal;  read-only mismatch trace, host/log bounds;  optional mastery union, original/reward ownership unchanged, cache/reset, absent provider/weapon, duplicate suppression and 64-card bound\n"
+        }
+      ]
+    },
+    {
+      "test": "registry_test",
+      "compile": 0,
+      "output": "",
+      "runs": [
+        {
+          "args": [],
+          "exit": 0,
+          "output": "PASS: exact drum/angled predicates and AR class; 9 magazine/24 launcher hosts; BR36/DMR/SMG/vanilla exclusions; manufacturer-file override, future carbine host, duplicate/invalid rejection and 16-host SDK batch bounds\n"
+        }
+      ]
+    },
+    {
+      "test": "scope_rollout_test",
+      "compile": 0,
+      "output": "",
+      "runs": [
+        {
+          "args": [],
+          "exit": 0,
+          "output": "PASS: 28 eligible rifles/LMGs/standard2x SMGs, fixed16/12 SDK batches; Muster id retained; both Legacies and MG43C offered; sniper/native/unloaded/disabled-pack hosts excluded; saved scope ids stable across enabled pack sets\n"
+        }
+      ]
+    },
+    {
+      "test": "native_menu_test",
+      "compile": 0,
+      "output": "",
+      "runs": [
+        {
+          "args": [],
+          "exit": 0,
+          "output": "PASS: 15 captured native menus; exact retained descriptors, native mastery ownership, mod-host exclusion, idempotence, alias rejection, bounds, every row/count write-failure rollback and argument forwarding\n"
+        }
+      ]
+    },
+    {
+      "test": "labels_test",
+      "compile": 0,
+      "output": "",
+      "runs": [
+        {
+          "args": [],
+          "exit": 0,
+          "output": "PASS: local HE/WP labels, remote entity exclusion, unknown host/child/type protection, event size, one subscription, idempotence and failed-write rollback\n"
+        }
+      ]
+    },
+    {
+      "test": "dune_scope_test",
+      "compile": 0,
+      "output": "",
+      "runs": [
+        {
+          "args": [],
+          "exit": 0,
+          "output": "PASS: Dune10x scope only on Lynx/Long Fuse/Overwatch/Ballista; matching pack and SDK-added host required; disabled/absent/native/DMR hosts excluded; native10x base and private unit path retained\n"
+        }
+      ]
+    }
+  ],
+  "dll_sha256": "b4da8d7925734354d410fa074486ba79a30a8f32df729bdd489082c3228d88bc",
+  "inGameModelConfirmationPending": true
+}

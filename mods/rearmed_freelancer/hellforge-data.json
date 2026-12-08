@@ -1,0 +1,46 @@
+{
+  "format": 1,
+  "patches": [
+    {
+      "package": "armscompanies/freelancer/hud_sprite_pages",
+      "load": "session",
+      "resources": [
+        {
+          "icon": "icons/hud-sprites/00.png",
+          "name": "armscompanies/freelancer/hud_sprite_pages/page/042619c3cca45f9e",
+          "prepare": "image"
+        },
+        {
+          "icon": "icons/hud-sprites/01.png",
+          "name": "armscompanies/freelancer/hud_sprite_pages/page/2a0fc6ae776f00c0",
+          "prepare": "image"
+        },
+        {
+          "icon": "icons/hud-sprites/02.png",
+          "name": "armscompanies/freelancer/hud_sprite_pages/page/0e87767863d3dcd2",
+          "prepare": "image"
+        },
+        {
+          "icon": "icons/hud-sprites/03.png",
+          "name": "armscompanies/freelancer/hud_sprite_pages/page/49974c1f1f74a5d5",
+          "prepare": "image"
+        },
+        {
+          "icon": "icons/hud-sprites/04.png",
+          "name": "armscompanies/freelancer/hud_sprite_pages/page/a17eaf61fe16f253",
+          "prepare": "image"
+        },
+        {
+          "icon": "icons/hud-sprites/05.png",
+          "name": "armscompanies/freelancer/hud_sprite_pages/page/13b059cfba1dd800",
+          "prepare": "image"
+        },
+        {
+          "icon": "icons/hud-sprites/06.png",
+          "name": "armscompanies/freelancer/hud_sprite_pages/page/8ac9f6eea3e0e4d7",
+          "prepare": "image"
+        }
+      ]
+    }
+  ]
+}

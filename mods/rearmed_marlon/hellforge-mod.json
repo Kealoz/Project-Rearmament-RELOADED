@@ -1,0 +1,16 @@
+{
+  "format": 1,
+  "id": "armscompanies.marlon.rearmed",
+  "name": "Arms Companies - MarlonBRVP - Rearmed (GPU Sidecar Repair Test)",
+  "version": "0.3.2.10",
+  "description": "Finds its records in game tables HellForge has enlarged (many mod weapons loaded). F8 armory Trait 1-5 editable on this pack's weapons (saved, resettable; the pack's trait setup stays underneath); Covenant Trait rows edit the Covenant. Otherwise as 0.3.2.09: Restores complete working GPU/stream payloads for the mount-position patches; retains side UI, placement and BR14L/BR70 node corrections.",
+  "gameplay": true,
+  "coop": "shared",
+  "code": {
+    "dll": "marlon_guns.dll",
+    "sdk": 20,
+    "prebuilt": true,
+    "game": "25480438",
+    "live": false
+  }
+}
