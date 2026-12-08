@@ -1,0 +1,17 @@
+{
+  "version": "0.1.19",
+  "weapons": 10,
+  "gas_registrations": 0,
+  "gas_spawns": 0,
+  "gas_package_requests": 0,
+  "native_radiation_status_dependency": false,
+  "self_damage": "checked local chest injury2 per second after6 seconds attributed fire, gap1.5 resets",
+  "private_self_controls": 30,
+  "compositor_pages": 75,
+  "compositor_fields": 7758,
+  "assets_and_models_byte_exact_0118": true,
+  "installed_builder_passed": true,
+  "assertion_fixtures": 9,
+  "runtime_confirmed": false,
+  "continuous_beam_shot_events_unverified": true
+}

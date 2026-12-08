@@ -1,0 +1,16 @@
+{
+  "format": 1,
+  "id": "arsenal.rearmed.science",
+  "name": "Rearmed - MarlonBRVP Science Division",
+  "version": "0.1.19",
+  "description": "Self-radiation test: gas spawning removed; sustained-fire checked self-damage without native Radiation33 dependency.",
+  "gameplay": true,
+  "coop": "shared",
+  "code": {
+    "dll": "science_guns.dll",
+    "sdk": 20,
+    "prebuilt": true,
+    "game": "25480438",
+    "live": false
+  }
+}

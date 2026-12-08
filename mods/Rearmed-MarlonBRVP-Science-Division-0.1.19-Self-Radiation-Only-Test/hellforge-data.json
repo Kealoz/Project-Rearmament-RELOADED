@@ -1,0 +1,704 @@
+{
+  "format": 1,
+  "patches": [
+    {
+      "package": "trio/rearmed/science/assets",
+      "load": "session",
+      "resources": [
+        {
+          "type": "material",
+          "include": [
+            "0x00DD040EC2EBA9AF",
+            "0x1D5A89F95A95715F",
+            "0x228F6C8F03DF56DF",
+            "0x2659A0B89D51D5A8",
+            "0x2D488B210A54DF9D",
+            "0x2EC37E118E381C79",
+            "0x47FCA629906E36EA",
+            "0x6B9F33361B025760",
+            "0x6D07A67B2581FE8A",
+            "0x731C19E0B30F79E4",
+            "0x7ED43EC819A9DA83",
+            "0x8CFF9D11BDF20744",
+            "0xAAE6D28D0F5FBC03",
+            "0xAAFF09988520EC6A",
+            "0xB22948CB957A7816",
+            "0xB2418A431E23F7EB",
+            "0xB9A309411C65B8B9",
+            "0xC3D7E873819C59AA",
+            "0xCBBF07642B8FAD38",
+            "0xCFD27911514144FA",
+            "0xD8D4A1533B16ABB7",
+            "0xDB4EBA592A6483EC",
+            "0xDED20067E81BFC4F",
+            "0xDF5009D6E27405F1",
+            "0xE2163AA3132DDC3A",
+            "0xF7371CF72F4C7527",
+            "0xFD0D889A12575A88"
+          ]
+        },
+        {
+          "type": "particles",
+          "include": [
+            "0xAA3E9927A36A96FB",
+            "0xB75BDEC789DA8C55",
+            "0xDBAF8323AA29198D"
+          ]
+        },
+        {
+          "type": "texture",
+          "include": [
+            "0x052996AA58028D6D",
+            "0x147F4F3D488EDE72",
+            "0x217AA982D88F8D4D",
+            "0x260CFA47ABDA1313",
+            "0x76BF00E58C18BFFA",
+            "0x7911006319B80D9C",
+            "0x82722BB2346E0ADA",
+            "0x9663CB9F725507F4",
+            "0x9C5191FB9EEA4BF7",
+            "0xD5ED357196AC96E7",
+            "0xE127474C8344280D",
+            "0xE50821F14A4DF1FC",
+            "0xF48B19C0A6BA9889",
+            "0x731C19E0B30F79E4"
+          ]
+        },
+        {
+          "type": "unit",
+          "include": [
+            "0x85F06AD11B6082B0"
+          ]
+        },
+        {
+          "type": "particles",
+          "copy": "0x698B1C70167A03AE",
+          "name": "trio/rearmed/science/chlorite/weapon/effects/beam_green",
+          "curves": {
+            "colour": "#35FF55"
+          },
+          "replace": [
+            {
+              "from": "0x5335E7A1FB0587BB",
+              "to": "trio/rearmed/science/chlorite/weapon/effects/beam_material/5335e7a1fb0587bb"
+            },
+            {
+              "from": "0x7F6740A9DDDEC2CB",
+              "to": "trio/rearmed/science/chlorite/weapon/effects/beam_material/7f6740a9dddec2cb"
+            },
+            {
+              "from": "0x45831B095ED84A0A",
+              "to": "trio/rearmed/science/chlorite/weapon/effects/beam_material/45831b095ed84a0a"
+            }
+          ]
+        },
+        {
+          "type": "particles",
+          "copy": "0x698B1C70167A03AE",
+          "name": "trio/rearmed/science/verdant/weapon/effects/beam_green",
+          "curves": {
+            "colour": "#35FF55"
+          },
+          "replace": [
+            {
+              "from": "0x5335E7A1FB0587BB",
+              "to": "trio/rearmed/science/verdant/weapon/effects/beam_material/5335e7a1fb0587bb"
+            },
+            {
+              "from": "0x7F6740A9DDDEC2CB",
+              "to": "trio/rearmed/science/verdant/weapon/effects/beam_material/7f6740a9dddec2cb"
+            },
+            {
+              "from": "0x45831B095ED84A0A",
+              "to": "trio/rearmed/science/verdant/weapon/effects/beam_material/45831b095ed84a0a"
+            }
+          ]
+        },
+        {
+          "type": "particles",
+          "copy": "0xAA3E9927A36A96FB",
+          "name": "trio/rearmed/science/criticality/weapon/effects/spawn_green",
+          "curves": {
+            "colour": "#35FF55"
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0xB9A309411C65B8B9",
+          "name": "trio/rearmed/science/criticality/weapon/effects/flight_material",
+          "colours": {
+            "0xB4138578": [
+              0.03,
+              1,
+              0.08
+            ],
+            "0x5086EEA5": [
+              0.1,
+              1,
+              0.18
+            ],
+            "0x13C347CA": [
+              0.01,
+              0.45,
+              0.03
+            ]
+          }
+        },
+        {
+          "type": "particles",
+          "copy": "0xB75BDEC789DA8C55",
+          "name": "trio/rearmed/science/criticality/weapon/effects/flight_green",
+          "replace": [
+            {
+              "to": "trio/rearmed/science/criticality/weapon/effects/flight_material",
+              "from": "0xB9A309411C65B8B9"
+            }
+          ],
+          "curves": {
+            "colour": "#35FF55"
+          }
+        },
+        {
+          "type": "particles",
+          "copy": "0xAA3E9927A36A96FB",
+          "name": "trio/rearmed/science/chainreaction/weapon/effects/spawn_green",
+          "curves": {
+            "colour": "#35FF55"
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0xB9A309411C65B8B9",
+          "name": "trio/rearmed/science/chainreaction/weapon/effects/flight_material",
+          "colours": {
+            "0xB4138578": [
+              0.03,
+              1,
+              0.08
+            ],
+            "0x5086EEA5": [
+              0.1,
+              1,
+              0.18
+            ],
+            "0x13C347CA": [
+              0.01,
+              0.45,
+              0.03
+            ]
+          }
+        },
+        {
+          "type": "particles",
+          "copy": "0xB75BDEC789DA8C55",
+          "name": "trio/rearmed/science/chainreaction/weapon/effects/flight_green",
+          "replace": [
+            {
+              "to": "trio/rearmed/science/chainreaction/weapon/effects/flight_material",
+              "from": "0xB9A309411C65B8B9"
+            }
+          ],
+          "curves": {
+            "colour": "#35FF55"
+          }
+        },
+        {
+          "type": "particles",
+          "copy": "0xAA3E9927A36A96FB",
+          "name": "trio/rearmed/science/deadzone/weapon/effects/spawn_green",
+          "curves": {
+            "colour": "#35FF55"
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0xB9A309411C65B8B9",
+          "name": "trio/rearmed/science/deadzone/weapon/effects/flight_material",
+          "colours": {
+            "0xB4138578": [
+              0.03,
+              1,
+              0.08
+            ],
+            "0x5086EEA5": [
+              0.1,
+              1,
+              0.18
+            ],
+            "0x13C347CA": [
+              0.01,
+              0.45,
+              0.03
+            ]
+          }
+        },
+        {
+          "type": "particles",
+          "copy": "0xB75BDEC789DA8C55",
+          "name": "trio/rearmed/science/deadzone/weapon/effects/flight_green",
+          "replace": [
+            {
+              "to": "trio/rearmed/science/deadzone/weapon/effects/flight_material",
+              "from": "0xB9A309411C65B8B9"
+            }
+          ],
+          "curves": {
+            "colour": "#35FF55"
+          }
+        },
+        {
+          "type": "particles",
+          "copy": "0xDBAF8323AA29198D",
+          "name": "trio/rearmed/science/glasshouse/weapon/effects/beam_green",
+          "curves": {
+            "colour": "#35FF55"
+          }
+        },
+        {
+          "type": "particles",
+          "copy": "0xAA3E9927A36A96FB",
+          "name": "trio/rearmed/science/firefly/weapon/effects/spawn_green",
+          "curves": {
+            "colour": "#35FF55"
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0xB9A309411C65B8B9",
+          "name": "trio/rearmed/science/firefly/weapon/effects/flight_material",
+          "colours": {
+            "0xB4138578": [
+              0.03,
+              1,
+              0.08
+            ],
+            "0x5086EEA5": [
+              0.1,
+              1,
+              0.18
+            ],
+            "0x13C347CA": [
+              0.01,
+              0.45,
+              0.03
+            ]
+          }
+        },
+        {
+          "type": "particles",
+          "copy": "0xB75BDEC789DA8C55",
+          "name": "trio/rearmed/science/firefly/weapon/effects/flight_green",
+          "replace": [
+            {
+              "to": "trio/rearmed/science/firefly/weapon/effects/flight_material",
+              "from": "0xB9A309411C65B8B9"
+            }
+          ],
+          "curves": {
+            "colour": "#35FF55"
+          }
+        },
+        {
+          "type": "particles",
+          "copy": "0xAA3E9927A36A96FB",
+          "name": "trio/rearmed/science/dosimeter/weapon/effects/spawn_green",
+          "curves": {
+            "colour": "#35FF55"
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0xB9A309411C65B8B9",
+          "name": "trio/rearmed/science/dosimeter/weapon/effects/flight_material",
+          "colours": {
+            "0xB4138578": [
+              0.03,
+              1,
+              0.08
+            ],
+            "0x5086EEA5": [
+              0.1,
+              1,
+              0.18
+            ],
+            "0x13C347CA": [
+              0.01,
+              0.45,
+              0.03
+            ]
+          }
+        },
+        {
+          "type": "particles",
+          "copy": "0xB75BDEC789DA8C55",
+          "name": "trio/rearmed/science/dosimeter/weapon/effects/flight_green",
+          "replace": [
+            {
+              "to": "trio/rearmed/science/dosimeter/weapon/effects/flight_material",
+              "from": "0xB9A309411C65B8B9"
+            }
+          ],
+          "curves": {
+            "colour": "#35FF55"
+          }
+        },
+        {
+          "type": "particles",
+          "copy": "0xAA3E9927A36A96FB",
+          "name": "trio/rearmed/science/nightglow/weapon/effects/spawn_green",
+          "curves": {
+            "colour": "#FF2418"
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0xB9A309411C65B8B9",
+          "name": "trio/rearmed/science/nightglow/weapon/effects/flight_material",
+          "colours": {
+            "0xB4138578": [
+              1,
+              0.015,
+              0.005
+            ],
+            "0x5086EEA5": [
+              1,
+              0.08,
+              0.02
+            ],
+            "0x13C347CA": [
+              0.45,
+              0.003,
+              0.001
+            ]
+          }
+        },
+        {
+          "type": "particles",
+          "copy": "0xB75BDEC789DA8C55",
+          "name": "trio/rearmed/science/nightglow/weapon/effects/flight_green",
+          "replace": [
+            {
+              "to": "trio/rearmed/science/nightglow/weapon/effects/flight_material",
+              "from": "0xB9A309411C65B8B9"
+            }
+          ],
+          "curves": {
+            "colour": "#FF2418"
+          }
+        },
+        {
+          "type": "particles",
+          "copy": "0xAA3E9927A36A96FB",
+          "name": "trio/rearmed/science/hazardlight/weapon/effects/spawn_green",
+          "curves": {
+            "colour": "#35FF55"
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0xB9A309411C65B8B9",
+          "name": "trio/rearmed/science/hazardlight/weapon/effects/flight_material",
+          "colours": {
+            "0xB4138578": [
+              0.03,
+              1,
+              0.08
+            ],
+            "0x5086EEA5": [
+              0.1,
+              1,
+              0.18
+            ],
+            "0x13C347CA": [
+              0.01,
+              0.45,
+              0.03
+            ]
+          }
+        },
+        {
+          "type": "particles",
+          "copy": "0xB75BDEC789DA8C55",
+          "name": "trio/rearmed/science/hazardlight/weapon/effects/flight_green",
+          "replace": [
+            {
+              "to": "trio/rearmed/science/hazardlight/weapon/effects/flight_material",
+              "from": "0xB9A309411C65B8B9"
+            }
+          ],
+          "curves": {
+            "colour": "#35FF55"
+          }
+        },
+        {
+          "type": "wwise_bank",
+          "include": [
+            "0x0F572C075B92063B",
+            "0x15559CC4D28A331F",
+            "0x160D95832337D914",
+            "0x9BC15125EBDAC50C",
+            "0xD34A7F76D1FD1A57",
+            "0xD7D5A09807E94CBA",
+            "0xE3B0B5F36BB0788E",
+            "0xE9A5E5E12FD10F52"
+          ]
+        },
+        {
+          "type": "wwise_dep",
+          "include": [
+            "0x0F572C075B92063B",
+            "0x15559CC4D28A331F",
+            "0x160D95832337D914",
+            "0x9BC15125EBDAC50C",
+            "0xD34A7F76D1FD1A57",
+            "0xD7D5A09807E94CBA",
+            "0xE3B0B5F36BB0788E",
+            "0xE9A5E5E12FD10F52"
+          ]
+        },
+        {
+          "type": "material",
+          "copy": "0x731C19E0B30F79E4",
+          "name": "trio/rearmed/science/chlorite/hud_icon",
+          "replace": [
+            {
+              "from": "0x731C19E0B30F79E4",
+              "to": "trio/rearmed/science/chlorite/hud_icon"
+            }
+          ]
+        },
+        {
+          "texture": "icons/chlorite.png",
+          "name": "trio/rearmed/science/chlorite/hud_icon",
+          "format": "bc3"
+        },
+        {
+          "type": "material",
+          "copy": "0x731C19E0B30F79E4",
+          "name": "trio/rearmed/science/verdant/hud_icon",
+          "replace": [
+            {
+              "from": "0x731C19E0B30F79E4",
+              "to": "trio/rearmed/science/verdant/hud_icon"
+            }
+          ]
+        },
+        {
+          "texture": "icons/verdant.png",
+          "name": "trio/rearmed/science/verdant/hud_icon",
+          "format": "bc3"
+        },
+        {
+          "type": "material",
+          "copy": "0x731C19E0B30F79E4",
+          "name": "trio/rearmed/science/criticality/hud_icon",
+          "replace": [
+            {
+              "from": "0x731C19E0B30F79E4",
+              "to": "trio/rearmed/science/criticality/hud_icon"
+            }
+          ]
+        },
+        {
+          "texture": "icons/criticality.png",
+          "name": "trio/rearmed/science/criticality/hud_icon",
+          "format": "bc3"
+        },
+        {
+          "type": "material",
+          "copy": "0x731C19E0B30F79E4",
+          "name": "trio/rearmed/science/chainreaction/hud_icon",
+          "replace": [
+            {
+              "from": "0x731C19E0B30F79E4",
+              "to": "trio/rearmed/science/chainreaction/hud_icon"
+            }
+          ]
+        },
+        {
+          "texture": "icons/chainreaction.png",
+          "name": "trio/rearmed/science/chainreaction/hud_icon",
+          "format": "bc3"
+        },
+        {
+          "type": "material",
+          "copy": "0x731C19E0B30F79E4",
+          "name": "trio/rearmed/science/deadzone/hud_icon",
+          "replace": [
+            {
+              "from": "0x731C19E0B30F79E4",
+              "to": "trio/rearmed/science/deadzone/hud_icon"
+            }
+          ]
+        },
+        {
+          "texture": "icons/deadzone.png",
+          "name": "trio/rearmed/science/deadzone/hud_icon",
+          "format": "bc3"
+        },
+        {
+          "type": "material",
+          "copy": "0x731C19E0B30F79E4",
+          "name": "trio/rearmed/science/glasshouse/hud_icon",
+          "replace": [
+            {
+              "from": "0x731C19E0B30F79E4",
+              "to": "trio/rearmed/science/glasshouse/hud_icon"
+            }
+          ]
+        },
+        {
+          "texture": "icons/glasshouse.png",
+          "name": "trio/rearmed/science/glasshouse/hud_icon",
+          "format": "bc3"
+        },
+        {
+          "type": "material",
+          "copy": "0x731C19E0B30F79E4",
+          "name": "trio/rearmed/science/firefly/hud_icon",
+          "replace": [
+            {
+              "from": "0x731C19E0B30F79E4",
+              "to": "trio/rearmed/science/firefly/hud_icon"
+            }
+          ]
+        },
+        {
+          "texture": "icons/firefly.png",
+          "name": "trio/rearmed/science/firefly/hud_icon",
+          "format": "bc3"
+        },
+        {
+          "type": "material",
+          "copy": "0x731C19E0B30F79E4",
+          "name": "trio/rearmed/science/dosimeter/hud_icon",
+          "replace": [
+            {
+              "from": "0x731C19E0B30F79E4",
+              "to": "trio/rearmed/science/dosimeter/hud_icon"
+            }
+          ]
+        },
+        {
+          "texture": "icons/dosimeter.png",
+          "name": "trio/rearmed/science/dosimeter/hud_icon",
+          "format": "bc3"
+        },
+        {
+          "type": "material",
+          "copy": "0x731C19E0B30F79E4",
+          "name": "trio/rearmed/science/nightglow/hud_icon",
+          "replace": [
+            {
+              "from": "0x731C19E0B30F79E4",
+              "to": "trio/rearmed/science/nightglow/hud_icon"
+            }
+          ]
+        },
+        {
+          "texture": "icons/nightglow.png",
+          "name": "trio/rearmed/science/nightglow/hud_icon",
+          "format": "bc3"
+        },
+        {
+          "type": "material",
+          "copy": "0x731C19E0B30F79E4",
+          "name": "trio/rearmed/science/hazardlight/hud_icon",
+          "replace": [
+            {
+              "from": "0x731C19E0B30F79E4",
+              "to": "trio/rearmed/science/hazardlight/hud_icon"
+            }
+          ]
+        },
+        {
+          "texture": "icons/hazardlight.png",
+          "name": "trio/rearmed/science/hazardlight/hud_icon",
+          "format": "bc3"
+        },
+        {
+          "type": "material",
+          "copy": "0x5335E7A1FB0587BB",
+          "name": "trio/rearmed/science/chlorite/weapon/effects/beam_material/5335e7a1fb0587bb",
+          "colours": {
+            "0xF0D16EC3": [
+              0.03,
+              1,
+              0.08
+            ]
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0x7F6740A9DDDEC2CB",
+          "name": "trio/rearmed/science/chlorite/weapon/effects/beam_material/7f6740a9dddec2cb",
+          "colours": {
+            "0xF0D16EC3": [
+              0.03,
+              1,
+              0.08
+            ],
+            "0xF957A475": [
+              0.06,
+              1,
+              0.12
+            ]
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0x45831B095ED84A0A",
+          "name": "trio/rearmed/science/chlorite/weapon/effects/beam_material/45831b095ed84a0a",
+          "colours": {
+            "0x06776DDA": [
+              0.0135,
+              0.45,
+              0.036
+            ]
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0x5335E7A1FB0587BB",
+          "name": "trio/rearmed/science/verdant/weapon/effects/beam_material/5335e7a1fb0587bb",
+          "colours": {
+            "0xF0D16EC3": [
+              0.03,
+              1,
+              0.08
+            ]
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0x7F6740A9DDDEC2CB",
+          "name": "trio/rearmed/science/verdant/weapon/effects/beam_material/7f6740a9dddec2cb",
+          "colours": {
+            "0xF0D16EC3": [
+              0.03,
+              1,
+              0.08
+            ],
+            "0xF957A475": [
+              0.06,
+              1,
+              0.12
+            ]
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0x45831B095ED84A0A",
+          "name": "trio/rearmed/science/verdant/weapon/effects/beam_material/45831b095ed84a0a",
+          "colours": {
+            "0x06776DDA": [
+              0.0135,
+              0.45,
+              0.036
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}
